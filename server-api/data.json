@@ -1,0 +1,1400 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "category": "yuzuk",
+      "brand": "Zenith",
+      "image": 0,
+      "carat": "0,10",
+      "name": "0,10 Karat Pırlanta Yüzük",
+      "price": 8900,
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 2,
+      "category": "kolye",
+      "brand": "Anturaj",
+      "image": 4,
+      "carat": "0,17",
+      "name": "0,17 Karat Pırlanta Kolye",
+      "price": 22800,
+      "fast": true,
+      "sale": false
+    },
+    {
+      "id": 3,
+      "category": "kupe",
+      "brand": "Tulip",
+      "image": 8,
+      "carat": "0,24",
+      "name": "0,24 Karat Pırlanta Küpe",
+      "price": 36700,
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 4,
+      "category": "bileklik",
+      "brand": "Melis",
+      "image": 12,
+      "carat": "0,31",
+      "name": "0,31 Karat Pırlanta Bileklik",
+      "price": 50600,
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 5,
+      "category": "tektas",
+      "brand": "Luna",
+      "image": 1,
+      "carat": "0,38",
+      "name": "0,38 Karat Pırlanta Tektaş Yüzük",
+      "price": 64500,
+      "fast": true,
+      "sale": false
+    },
+    {
+      "id": 6,
+      "category": "alyans",
+      "brand": "Aura",
+      "image": 2,
+      "carat": "0,45",
+      "name": "0,45 Karat Pırlanta Alyans",
+      "price": 78400,
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 7,
+      "category": "baget",
+      "brand": "Perla",
+      "image": 3,
+      "carat": "0,52",
+      "name": "0,52 Karat Pırlanta Baget Yüzük",
+      "price": 92300,
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 8,
+      "category": "renkli",
+      "brand": "Vera",
+      "image": 6,
+      "carat": "0,59",
+      "name": "0,59 Karat Pırlanta Zümrüt Kolye",
+      "price": 13200,
+      "fast": true,
+      "sale": false
+    },
+    {
+      "id": 9,
+      "category": "saat",
+      "brand": "Zenith",
+      "image": 15,
+      "carat": "0,66",
+      "name": "0,66 Karat Pırlanta Saat",
+      "price": 27100,
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 10,
+      "category": "altin",
+      "brand": "Anturaj",
+      "image": 13,
+      "carat": "0,73",
+      "name": "0,73 Karat Pırlanta Altın Bileklik",
+      "price": 41000,
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 11,
+      "category": "yuzuk",
+      "brand": "Melis",
+      "image": 1,
+      "carat": "0,80",
+      "name": "0,80 Karat Pırlanta Yüzük",
+      "price": 54900,
+      "fast": true,
+      "sale": false
+    },
+    {
+      "id": 12,
+      "category": "kolye",
+      "brand": "Luna",
+      "image": 5,
+      "carat": "0,87",
+      "name": "0,87 Karat Pırlanta Kolye",
+      "price": 68800,
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 13,
+      "category": "kupe",
+      "brand": "Aura",
+      "image": 9,
+      "carat": "0,94",
+      "name": "0,94 Karat Pırlanta Küpe",
+      "price": 82700,
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 14,
+      "category": "bileklik",
+      "brand": "Perla",
+      "image": 13,
+      "carat": "1,01",
+      "name": "1,01 Karat Pırlanta Bileklik",
+      "price": 96600,
+      "fast": true,
+      "sale": false
+    },
+    {
+      "id": 15,
+      "category": "tektas",
+      "brand": "Vera",
+      "image": 2,
+      "carat": "0,11",
+      "name": "0,11 Karat Pırlanta Tektaş Yüzük",
+      "price": 17500,
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 16,
+      "category": "alyans",
+      "brand": "Zenith",
+      "image": 0,
+      "carat": "0,18",
+      "name": "0,18 Karat Pırlanta Alyans",
+      "price": 31400,
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 17,
+      "category": "baget",
+      "brand": "Anturaj",
+      "image": 1,
+      "carat": "0,25",
+      "name": "0,25 Karat Pırlanta Baget Yüzük",
+      "price": 45300,
+      "fast": true,
+      "sale": false
+    },
+    {
+      "id": 18,
+      "category": "renkli",
+      "brand": "Tulip",
+      "image": 11,
+      "carat": "0,32",
+      "name": "0,32 Karat Pırlanta Yakut Küpe",
+      "price": 59200,
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 19,
+      "category": "saat",
+      "brand": "Melis",
+      "image": 15,
+      "carat": "0,39",
+      "name": "0,39 Karat Pırlanta Saat",
+      "price": 73100,
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 20,
+      "category": "altin",
+      "brand": "Luna",
+      "image": 14,
+      "carat": "0,46",
+      "name": "0,46 Karat Pırlanta Altın Bileklik",
+      "price": 87000,
+      "fast": true,
+      "sale": false
+    },
+    {
+      "id": 21,
+      "category": "yuzuk",
+      "brand": "Perla",
+      "image": 2,
+      "carat": "0,53",
+      "name": "0,53 Karat Pırlanta Yüzük",
+      "price": 100900,
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 22,
+      "category": "kolye",
+      "brand": "Vera",
+      "image": 6,
+      "carat": "0,60",
+      "name": "0,60 Karat Pırlanta Kolye",
+      "price": 21800,
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 23,
+      "category": "kupe",
+      "brand": "Zenith",
+      "image": 10,
+      "carat": "0,67",
+      "name": "0,67 Karat Pırlanta Küpe",
+      "price": 35700,
+      "fast": true,
+      "sale": false
+    },
+    {
+      "id": 24,
+      "category": "bileklik",
+      "brand": "Anturaj",
+      "image": 14,
+      "carat": "0,74",
+      "name": "0,74 Karat Pırlanta Bileklik",
+      "price": 49600,
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 25,
+      "category": "tektas",
+      "brand": "Tulip",
+      "image": 3,
+      "carat": "0,81",
+      "name": "0,81 Karat Pırlanta Tektaş Yüzük",
+      "price": 63500,
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 26,
+      "category": "alyans",
+      "brand": "Melis",
+      "image": 2,
+      "carat": "0,88",
+      "name": "0,88 Karat Pırlanta Alyans",
+      "price": 77400,
+      "fast": true,
+      "sale": false
+    },
+    {
+      "id": 27,
+      "category": "baget",
+      "brand": "Luna",
+      "image": 3,
+      "carat": "0,95",
+      "name": "0,95 Karat Pırlanta Baget Yüzük",
+      "price": 91300,
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 28,
+      "category": "renkli",
+      "brand": "Aura",
+      "image": 6,
+      "carat": "1,02",
+      "name": "1,02 Karat Pırlanta Zümrüt Kolye",
+      "price": 12200,
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 29,
+      "category": "saat",
+      "brand": "Perla",
+      "image": 15,
+      "carat": "0,12",
+      "name": "0,12 Karat Pırlanta Saat",
+      "price": 26100,
+      "fast": true,
+      "sale": false
+    },
+    {
+      "id": 30,
+      "category": "altin",
+      "brand": "Vera",
+      "image": 13,
+      "carat": "0,19",
+      "name": "0,19 Karat Pırlanta Altın Bileklik",
+      "price": 40000,
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 31,
+      "category": "yuzuk",
+      "brand": "Anturaj",
+      "image": 3,
+      "carat": "0,26",
+      "name": "0,26 Karat Pırlanta Yüzük",
+      "price": 53900,
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 32,
+      "category": "kolye",
+      "brand": "Tulip",
+      "image": 7,
+      "carat": "0,33",
+      "name": "0,33 Karat Pırlanta Kolye",
+      "price": 67800,
+      "fast": true,
+      "sale": false
+    },
+    {
+      "id": 33,
+      "category": "kupe",
+      "brand": "Melis",
+      "image": 11,
+      "carat": "0,40",
+      "name": "0,40 Karat Pırlanta Küpe",
+      "price": 81700,
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 34,
+      "category": "bileklik",
+      "brand": "Luna",
+      "image": 12,
+      "carat": "0,47",
+      "name": "0,47 Karat Pırlanta Bileklik",
+      "price": 95600,
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 35,
+      "category": "tektas",
+      "brand": "Aura",
+      "image": 0,
+      "carat": "0,54",
+      "name": "0,54 Karat Pırlanta Tektaş Yüzük",
+      "price": 16500,
+      "fast": true,
+      "sale": false
+    },
+    {
+      "id": 36,
+      "category": "alyans",
+      "brand": "Perla",
+      "image": 0,
+      "carat": "0,61",
+      "name": "0,61 Karat Pırlanta Alyans",
+      "price": 30400,
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 37,
+      "category": "baget",
+      "brand": "Vera",
+      "image": 1,
+      "carat": "0,68",
+      "name": "0,68 Karat Pırlanta Baget Yüzük",
+      "price": 44300,
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 38,
+      "category": "renkli",
+      "brand": "Zenith",
+      "image": 11,
+      "carat": "0,75",
+      "name": "0,75 Karat Pırlanta Yakut Küpe",
+      "price": 58200,
+      "fast": true,
+      "sale": false
+    },
+    {
+      "id": 39,
+      "category": "saat",
+      "brand": "Anturaj",
+      "image": 15,
+      "carat": "0,82",
+      "name": "0,82 Karat Pırlanta Saat",
+      "price": 72100,
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 40,
+      "category": "altin",
+      "brand": "Tulip",
+      "image": 14,
+      "carat": "0,89",
+      "name": "0,89 Karat Pırlanta Altın Bileklik",
+      "price": 86000,
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 41,
+      "category": "yuzuk",
+      "brand": "Luna",
+      "image": 0,
+      "carat": "0,96",
+      "name": "0,96 Karat Pırlanta Yüzük",
+      "price": 99900,
+      "fast": true,
+      "sale": false
+    },
+    {
+      "id": 42,
+      "category": "kolye",
+      "brand": "Aura",
+      "image": 4,
+      "carat": "1,03",
+      "name": "1,03 Karat Pırlanta Kolye",
+      "price": 20800,
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 43,
+      "category": "kupe",
+      "brand": "Perla",
+      "image": 8,
+      "carat": "0,13",
+      "name": "0,13 Karat Pırlanta Küpe",
+      "price": 34700,
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 44,
+      "category": "bileklik",
+      "brand": "Vera",
+      "image": 13,
+      "carat": "0,20",
+      "name": "0,20 Karat Pırlanta Bileklik",
+      "price": 48600,
+      "fast": true,
+      "sale": false
+    },
+    {
+      "id": 45,
+      "category": "tektas",
+      "brand": "Zenith",
+      "image": 1,
+      "carat": "0,27",
+      "name": "0,27 Karat Pırlanta Tektaş Yüzük",
+      "price": 62500,
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 46,
+      "category": "alyans",
+      "brand": "Anturaj",
+      "image": 2,
+      "carat": "0,34",
+      "name": "0,34 Karat Pırlanta Alyans",
+      "price": 76400,
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 47,
+      "category": "baget",
+      "brand": "Tulip",
+      "image": 3,
+      "carat": "0,41",
+      "name": "0,41 Karat Pırlanta Baget Yüzük",
+      "price": 90300,
+      "fast": true,
+      "sale": false
+    },
+    {
+      "id": 48,
+      "category": "renkli",
+      "brand": "Melis",
+      "image": 6,
+      "carat": "0,48",
+      "name": "0,48 Karat Pırlanta Zümrüt Kolye",
+      "price": 11200,
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 49,
+      "category": "saat",
+      "brand": "Luna",
+      "image": 15,
+      "carat": "0,55",
+      "name": "0,55 Karat Pırlanta Saat",
+      "price": 25100,
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 50,
+      "category": "altin",
+      "brand": "Aura",
+      "image": 13,
+      "carat": "0,62",
+      "name": "0,62 Karat Pırlanta Altın Bileklik",
+      "price": 39000,
+      "fast": true,
+      "sale": false
+    },
+    {
+      "id": 51,
+      "category": "yuzuk",
+      "brand": "Vera",
+      "image": 1,
+      "carat": "0,69",
+      "name": "0,69 Karat Pırlanta Yüzük",
+      "price": 52900,
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 52,
+      "category": "kolye",
+      "brand": "Zenith",
+      "image": 5,
+      "carat": "0,76",
+      "name": "0,76 Karat Pırlanta Kolye",
+      "price": 66800,
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 53,
+      "category": "kupe",
+      "brand": "Anturaj",
+      "image": 9,
+      "carat": "0,83",
+      "name": "0,83 Karat Pırlanta Küpe",
+      "price": 80700,
+      "fast": true,
+      "sale": false
+    },
+    {
+      "id": 54,
+      "category": "bileklik",
+      "brand": "Tulip",
+      "image": 14,
+      "carat": "0,90",
+      "name": "0,90 Karat Pırlanta Bileklik",
+      "price": 94600,
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 55,
+      "category": "tektas",
+      "brand": "Melis",
+      "image": 2,
+      "carat": "0,97",
+      "name": "0,97 Karat Pırlanta Tektaş Yüzük",
+      "price": 15500,
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 56,
+      "category": "alyans",
+      "brand": "Luna",
+      "image": 0,
+      "carat": "1,04",
+      "name": "1,04 Karat Pırlanta Alyans",
+      "price": 29400,
+      "fast": true,
+      "sale": false
+    },
+    {
+      "id": 57,
+      "category": "baget",
+      "brand": "Aura",
+      "image": 1,
+      "carat": "0,14",
+      "name": "0,14 Karat Pırlanta Baget Yüzük",
+      "price": 43300,
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 58,
+      "category": "renkli",
+      "brand": "Perla",
+      "image": 11,
+      "carat": "0,21",
+      "name": "0,21 Karat Pırlanta Yakut Küpe",
+      "price": 57200,
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 59,
+      "category": "saat",
+      "brand": "Vera",
+      "image": 15,
+      "carat": "0,28",
+      "name": "0,28 Karat Pırlanta Saat",
+      "price": 71100,
+      "fast": true,
+      "sale": false
+    },
+    {
+      "id": 60,
+      "category": "altin",
+      "brand": "Zenith",
+      "image": 14,
+      "carat": "0,35",
+      "name": "0,35 Karat Pırlanta Altın Bileklik",
+      "price": 85000,
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 61,
+      "category": "yuzuk",
+      "brand": "Tulip",
+      "image": 2,
+      "carat": "0,42",
+      "name": "0,42 Karat Pırlanta Yüzük",
+      "price": 98900,
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 62,
+      "category": "kolye",
+      "brand": "Melis",
+      "image": 6,
+      "carat": "0,49",
+      "name": "0,49 Karat Pırlanta Kolye",
+      "price": 19800,
+      "fast": true,
+      "sale": false
+    },
+    {
+      "id": 63,
+      "category": "kupe",
+      "brand": "Luna",
+      "image": 10,
+      "carat": "0,56",
+      "name": "0,56 Karat Pırlanta Küpe",
+      "price": 33700,
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 64,
+      "category": "bileklik",
+      "brand": "Aura",
+      "image": 12,
+      "carat": "0,63",
+      "name": "0,63 Karat Pırlanta Bileklik",
+      "price": 47600,
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 65,
+      "category": "tektas",
+      "brand": "Perla",
+      "image": 3,
+      "carat": "0,70",
+      "name": "0,70 Karat Pırlanta Tektaş Yüzük",
+      "price": 61500,
+      "fast": true,
+      "sale": false
+    },
+    {
+      "id": 66,
+      "category": "alyans",
+      "brand": "Vera",
+      "image": 2,
+      "carat": "0,77",
+      "name": "0,77 Karat Pırlanta Alyans",
+      "price": 75400,
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 67,
+      "category": "baget",
+      "brand": "Zenith",
+      "image": 3,
+      "carat": "0,84",
+      "name": "0,84 Karat Pırlanta Baget Yüzük",
+      "price": 89300,
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 68,
+      "category": "renkli",
+      "brand": "Anturaj",
+      "image": 6,
+      "carat": "0,91",
+      "name": "0,91 Karat Pırlanta Zümrüt Kolye",
+      "price": 10200,
+      "fast": true,
+      "sale": false
+    },
+    {
+      "id": 69,
+      "category": "saat",
+      "brand": "Tulip",
+      "image": 15,
+      "carat": "0,98",
+      "name": "0,98 Karat Pırlanta Saat",
+      "price": 24100,
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 70,
+      "category": "altin",
+      "brand": "Melis",
+      "image": 13,
+      "carat": "1,05",
+      "name": "1,05 Karat Pırlanta Altın Bileklik",
+      "price": 38000,
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 71,
+      "category": "yuzuk",
+      "brand": "Aura",
+      "image": 3,
+      "carat": "0,15",
+      "name": "0,15 Karat Pırlanta Yüzük",
+      "price": 51900,
+      "fast": true,
+      "sale": false
+    },
+    {
+      "id": 72,
+      "category": "kolye",
+      "brand": "Perla",
+      "image": 7,
+      "carat": "0,22",
+      "name": "0,22 Karat Pırlanta Kolye",
+      "price": 65800,
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 73,
+      "category": "kupe",
+      "brand": "Vera",
+      "image": 11,
+      "carat": "0,29",
+      "name": "0,29 Karat Pırlanta Küpe",
+      "price": 79700,
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 74,
+      "category": "bileklik",
+      "brand": "Zenith",
+      "image": 13,
+      "carat": "0,36",
+      "name": "0,36 Karat Pırlanta Bileklik",
+      "price": 93600,
+      "fast": true,
+      "sale": false
+    },
+    {
+      "id": 75,
+      "category": "tektas",
+      "brand": "Anturaj",
+      "image": 0,
+      "carat": "0,43",
+      "name": "0,43 Karat Pırlanta Tektaş Yüzük",
+      "price": 14500,
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 76,
+      "category": "alyans",
+      "brand": "Tulip",
+      "image": 0,
+      "carat": "0,50",
+      "name": "0,50 Karat Pırlanta Alyans",
+      "price": 28400,
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 77,
+      "category": "baget",
+      "brand": "Melis",
+      "image": 1,
+      "carat": "0,57",
+      "name": "0,57 Karat Pırlanta Baget Yüzük",
+      "price": 42300,
+      "fast": true,
+      "sale": false
+    },
+    {
+      "id": 78,
+      "category": "renkli",
+      "brand": "Luna",
+      "image": 11,
+      "carat": "0,64",
+      "name": "0,64 Karat Pırlanta Yakut Küpe",
+      "price": 56200,
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 79,
+      "category": "saat",
+      "brand": "Aura",
+      "image": 15,
+      "carat": "0,71",
+      "name": "0,71 Karat Pırlanta Saat",
+      "price": 70100,
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 80,
+      "category": "altin",
+      "brand": "Perla",
+      "image": 14,
+      "carat": "0,78",
+      "name": "0,78 Karat Pırlanta Altın Bileklik",
+      "price": 84000,
+      "fast": true,
+      "sale": false
+    },
+    {
+      "id": 81,
+      "category": "yuzuk",
+      "brand": "Zenith",
+      "image": 0,
+      "carat": "0,85",
+      "name": "0,85 Karat Pırlanta Yüzük",
+      "price": 97900,
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 82,
+      "category": "kolye",
+      "brand": "Anturaj",
+      "image": 4,
+      "carat": "0,92",
+      "name": "0,92 Karat Pırlanta Kolye",
+      "price": 18800,
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 83,
+      "category": "kupe",
+      "brand": "Tulip",
+      "image": 8,
+      "carat": "0,99",
+      "name": "0,99 Karat Pırlanta Küpe",
+      "price": 32700,
+      "fast": true,
+      "sale": false
+    },
+    {
+      "id": 84,
+      "category": "bileklik",
+      "brand": "Melis",
+      "image": 14,
+      "carat": "1,06",
+      "name": "1,06 Karat Pırlanta Bileklik",
+      "price": 46600,
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 85,
+      "category": "tektas",
+      "brand": "Luna",
+      "image": 1,
+      "carat": "0,16",
+      "name": "0,16 Karat Pırlanta Tektaş Yüzük",
+      "price": 60500,
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 86,
+      "category": "alyans",
+      "brand": "Aura",
+      "image": 2,
+      "carat": "0,23",
+      "name": "0,23 Karat Pırlanta Alyans",
+      "price": 74400,
+      "fast": true,
+      "sale": false
+    },
+    {
+      "id": 87,
+      "category": "baget",
+      "brand": "Perla",
+      "image": 3,
+      "carat": "0,30",
+      "name": "0,30 Karat Pırlanta Baget Yüzük",
+      "price": 88300,
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 88,
+      "category": "renkli",
+      "brand": "Vera",
+      "image": 6,
+      "carat": "0,37",
+      "name": "0,37 Karat Pırlanta Zümrüt Kolye",
+      "price": 9200,
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 89,
+      "category": "saat",
+      "brand": "Zenith",
+      "image": 15,
+      "carat": "0,44",
+      "name": "0,44 Karat Pırlanta Saat",
+      "price": 23100,
+      "fast": true,
+      "sale": false
+    },
+    {
+      "id": 90,
+      "category": "altin",
+      "brand": "Anturaj",
+      "image": 13,
+      "carat": "0,51",
+      "name": "0,51 Karat Pırlanta Altın Bileklik",
+      "price": 37000,
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 91,
+      "category": "yuzuk",
+      "brand": "Melis",
+      "image": 1,
+      "carat": "0,58",
+      "name": "0,58 Karat Pırlanta Yüzük",
+      "price": 50900,
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 92,
+      "category": "kolye",
+      "brand": "Luna",
+      "image": 5,
+      "carat": "0,65",
+      "name": "0,65 Karat Pırlanta Kolye",
+      "price": 64800,
+      "fast": true,
+      "sale": false
+    },
+    {
+      "id": 93,
+      "category": "kupe",
+      "brand": "Aura",
+      "image": 9,
+      "carat": "0,72",
+      "name": "0,72 Karat Pırlanta Küpe",
+      "price": 78700,
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 94,
+      "category": "bileklik",
+      "brand": "Perla",
+      "image": 12,
+      "carat": "0,79",
+      "name": "0,79 Karat Pırlanta Bileklik",
+      "price": 92600,
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 95,
+      "category": "tektas",
+      "brand": "Vera",
+      "image": 2,
+      "carat": "0,86",
+      "name": "0,86 Karat Pırlanta Tektaş Yüzük",
+      "price": 13500,
+      "fast": true,
+      "sale": false
+    },
+    {
+      "id": 96,
+      "category": "alyans",
+      "brand": "Zenith",
+      "image": 0,
+      "carat": "0,93",
+      "name": "0,93 Karat Pırlanta Alyans",
+      "price": 27400,
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 97,
+      "category": "baget",
+      "brand": "Anturaj",
+      "image": 1,
+      "carat": "1,00",
+      "name": "1,00 Karat Pırlanta Baget Yüzük",
+      "price": 41300,
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 98,
+      "category": "renkli",
+      "brand": "Tulip",
+      "image": 11,
+      "carat": "0,10",
+      "name": "0,10 Karat Pırlanta Yakut Küpe",
+      "price": 55200,
+      "fast": true,
+      "sale": false
+    },
+    {
+      "id": 99,
+      "category": "saat",
+      "brand": "Melis",
+      "image": 15,
+      "carat": "0,17",
+      "name": "0,17 Karat Pırlanta Saat",
+      "price": 69100,
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 100,
+      "category": "altin",
+      "brand": "Luna",
+      "image": 14,
+      "carat": "0,24",
+      "name": "0,24 Karat Pırlanta Altın Bileklik",
+      "price": 83000,
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 101,
+      "category": "yuzuk",
+      "brand": "Perla",
+      "image": 2,
+      "carat": "0,31",
+      "name": "0,31 Karat Pırlanta Yüzük",
+      "price": 96900,
+      "fast": true,
+      "sale": false
+    },
+    {
+      "id": 102,
+      "category": "kolye",
+      "brand": "Vera",
+      "image": 6,
+      "carat": "0,38",
+      "name": "0,38 Karat Pırlanta Kolye",
+      "price": 17800,
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 103,
+      "category": "kupe",
+      "brand": "Zenith",
+      "image": 10,
+      "carat": "0,45",
+      "name": "0,45 Karat Pırlanta Küpe",
+      "price": 31700,
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 104,
+      "category": "bileklik",
+      "brand": "Anturaj",
+      "image": 13,
+      "carat": "0,52",
+      "name": "0,52 Karat Pırlanta Bileklik",
+      "price": 45600,
+      "fast": true,
+      "sale": false
+    },
+    {
+      "id": 105,
+      "category": "tektas",
+      "brand": "Tulip",
+      "image": 3,
+      "carat": "0,59",
+      "name": "0,59 Karat Pırlanta Tektaş Yüzük",
+      "price": 59500,
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 106,
+      "category": "alyans",
+      "brand": "Melis",
+      "image": 2,
+      "carat": "0,66",
+      "name": "0,66 Karat Pırlanta Alyans",
+      "price": 73400,
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 107,
+      "category": "baget",
+      "brand": "Luna",
+      "image": 3,
+      "carat": "0,73",
+      "name": "0,73 Karat Pırlanta Baget Yüzük",
+      "price": 87300,
+      "fast": true,
+      "sale": false
+    },
+    {
+      "id": 108,
+      "category": "renkli",
+      "brand": "Aura",
+      "image": 6,
+      "carat": "0,80",
+      "name": "0,80 Karat Pırlanta Zümrüt Kolye",
+      "price": 101200,
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 109,
+      "category": "saat",
+      "brand": "Perla",
+      "image": 15,
+      "carat": "0,87",
+      "name": "0,87 Karat Pırlanta Saat",
+      "price": 22100,
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 110,
+      "category": "altin",
+      "brand": "Vera",
+      "image": 13,
+      "carat": "0,94",
+      "name": "0,94 Karat Pırlanta Altın Bileklik",
+      "price": 36000,
+      "fast": true,
+      "sale": false
+    },
+    {
+      "id": 111,
+      "category": "yuzuk",
+      "brand": "Anturaj",
+      "image": 3,
+      "carat": "1,01",
+      "name": "1,01 Karat Pırlanta Yüzük",
+      "price": 49900,
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 112,
+      "category": "kolye",
+      "brand": "Tulip",
+      "image": 7,
+      "carat": "0,11",
+      "name": "0,11 Karat Pırlanta Kolye",
+      "price": 63800,
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 113,
+      "category": "kupe",
+      "brand": "Melis",
+      "image": 11,
+      "carat": "0,18",
+      "name": "0,18 Karat Pırlanta Küpe",
+      "price": 77700,
+      "fast": true,
+      "sale": false
+    },
+    {
+      "id": 114,
+      "category": "bileklik",
+      "brand": "Luna",
+      "image": 14,
+      "carat": "0,25",
+      "name": "0,25 Karat Pırlanta Bileklik",
+      "price": 91600,
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 115,
+      "category": "tektas",
+      "brand": "Aura",
+      "image": 0,
+      "carat": "0,32",
+      "name": "0,32 Karat Pırlanta Tektaş Yüzük",
+      "price": 12500,
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 116,
+      "category": "alyans",
+      "brand": "Perla",
+      "image": 0,
+      "carat": "0,39",
+      "name": "0,39 Karat Pırlanta Alyans",
+      "price": 26400,
+      "fast": true,
+      "sale": false
+    },
+    {
+      "id": 117,
+      "category": "baget",
+      "brand": "Vera",
+      "image": 1,
+      "carat": "0,46",
+      "name": "0,46 Karat Pırlanta Baget Yüzük",
+      "price": 40300,
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 118,
+      "category": "renkli",
+      "brand": "Zenith",
+      "image": 11,
+      "carat": "0,53",
+      "name": "0,53 Karat Pırlanta Yakut Küpe",
+      "price": 54200,
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 119,
+      "category": "saat",
+      "brand": "Anturaj",
+      "image": 15,
+      "carat": "0,60",
+      "name": "0,60 Karat Pırlanta Saat",
+      "price": 68100,
+      "fast": true,
+      "sale": false
+    },
+    {
+      "id": 120,
+      "category": "altin",
+      "brand": "Tulip",
+      "image": 14,
+      "carat": "0,67",
+      "name": "0,67 Karat Pırlanta Altın Bileklik",
+      "price": 82000,
+      "fast": false,
+      "sale": true
+    }
+  ],
+  "categories": [
+    {
+      "id": "yuzuk",
+      "name": "Yüzük"
+    },
+    {
+      "id": "kolye",
+      "name": "Kolye"
+    },
+    {
+      "id": "kupe",
+      "name": "Küpe"
+    },
+    {
+      "id": "bileklik",
+      "name": "Bileklik"
+    },
+    {
+      "id": "tektas",
+      "name": "Tektaş"
+    },
+    {
+      "id": "alyans",
+      "name": "Alyans"
+    },
+    {
+      "id": "baget",
+      "name": "Baget Yüzük"
+    },
+    {
+      "id": "renkli",
+      "name": "Renkli Taşlar"
+    },
+    {
+      "id": "saat",
+      "name": "Saat"
+    },
+    {
+      "id": "altin",
+      "name": "Altın"
+    }
+  ],
+  "brands": [
+    "Zenith",
+    "Anturaj",
+    "Tulip",
+    "Melis",
+    "Luna",
+    "Aura",
+    "Perla",
+    "Vera"
+  ],
+  "stores": [
+    "İstanbul • Nişantaşı",
+    "İstanbul • Kadıköy",
+    "Ankara • Çankaya",
+    "İzmir • Alsancak",
+    "Bursa • Nilüfer"
+  ],
+  "banners": [
+    {
+      "title": "Tektaş Pırlanta",
+      "subtitle": "AŞKIN EN IŞILTILI HALİ",
+      "link": "/kategori/tektas"
+    },
+    {
+      "title": "Pırlanta Fırsatları",
+      "subtitle": "SEÇİLİ MODELLERDE ÖZEL FİYATLAR",
+      "link": "/kampanya/firsatlar"
+    },
+    {
+      "title": "Zenith Koleksiyonu",
+      "subtitle": "ZAMANSIZ BİR IŞILTI",
+      "link": "/marka/Zenith"
+    }
+  ]
+}
