@@ -20,3 +20,6 @@ Araçlar Codex, Node.js, ImageGen, Chrome, Playwright ve FFmpeg. Kullanıcı ist
 
 Öğrencinin ayrıca yaptığı bir değişiklik bu oturumda bildirilmedi.
 
+
+## İkinci sürüm
+Kullanıcı daha yakın bir eşleşme istedi. Codex uygulama içi tarayıcıda canlı mağazanın dar ve geniş ekranlarını inceleyebildi. ImageGen ile portre, kış vitrini ve dört katalog görseli üretildi. Başlık, menüler, ürün kartları, hizmet şeridi ve detay sayfası değiştirildi. İlk sürümün videosu güncel tasarımı göstermiyor.

@@ -9,20 +9,21 @@ function topPage() {
 }
 </script>
 <template>
-  <div class="wrap">
-    <BreadTrail :title="title" /><ZenTitle class="center">{{ title }}</ZenTitle>
+  <div class="listing">
+    <img class="winter" src="/winter.webp" alt="Kış koleksiyonu" /><ZenTitle
+      class="center"
+      >{{ title }}</ZenTitle
+    >
     <div class="row between bar">
-      <ZenButton @click="ui.panel = 'filter'">Filtrele　＋</ZenButton
-      >{{ result.length }} ürün<select
-        v-model="filter.sort"
-        aria-label="Sıralama"
-      >
-        <option value="">Önerilen</option>
+      <button @click="ui.panel = 'filter'">▼　Filtrele</button>
+      <select v-model="filter.sort" aria-label="Sıralama">
+        <option value="">⇅　Sırala</option>
         <option value="asc">Artan Fiyat</option>
         <option value="desc">Azalan Fiyat</option>
       </select>
     </div>
     <ProductGrid
+      promo
       :list="result.slice((filter.page - 1) * 12, filter.page * 12)"
     />
     <div class="center pad">

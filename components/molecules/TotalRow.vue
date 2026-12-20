@@ -3,7 +3,6 @@ defineProps<{ label: string; value: number }>();
 </script>
 <template>
   <div class="row between">
-    <ZenNote>{{ label }}</ZenNote
-    ><ZenPrice :value="value" />
+    <ZenNote>{{ label }}</ZenNote><ZenPrice :value="value" />
   </div>
 </template>

@@ -1319,36 +1319,256 @@
       "price": 82000,
       "fast": false,
       "sale": true
+    },
+    {
+      "id": 121,
+      "category": "erkek",
+      "brand": "Zenith",
+      "name": "Zenith Erkek Deri Bileklik",
+      "price": 3900,
+      "image": 16,
+      "fast": true,
+      "sale": false,
+      "carat": "0,20"
+    },
+    {
+      "id": 122,
+      "category": "erkek",
+      "brand": "Anturaj",
+      "name": "Anturaj Erkek Deri Bileklik",
+      "price": 5100,
+      "image": 16,
+      "fast": true,
+      "sale": false,
+      "carat": "0,20"
+    },
+    {
+      "id": 123,
+      "category": "erkek",
+      "brand": "Tulip",
+      "name": "Tulip Erkek Deri Bileklik",
+      "price": 6300,
+      "image": 16,
+      "fast": true,
+      "sale": false,
+      "carat": "0,20"
+    },
+    {
+      "id": 124,
+      "category": "erkek",
+      "brand": "Melis",
+      "name": "Melis Erkek Deri Bileklik",
+      "price": 7500,
+      "image": 16,
+      "fast": true,
+      "sale": false,
+      "carat": "0,20"
+    },
+    {
+      "id": 125,
+      "category": "parfum",
+      "brand": "Zenith",
+      "name": "Zenith Parfüm",
+      "price": 4400,
+      "image": 17,
+      "fast": true,
+      "sale": false,
+      "carat": "0,20"
+    },
+    {
+      "id": 126,
+      "category": "parfum",
+      "brand": "Anturaj",
+      "name": "Anturaj Parfüm",
+      "price": 5600,
+      "image": 17,
+      "fast": true,
+      "sale": false,
+      "carat": "0,20"
+    },
+    {
+      "id": 127,
+      "category": "parfum",
+      "brand": "Tulip",
+      "name": "Tulip Parfüm",
+      "price": 6800,
+      "image": 17,
+      "fast": true,
+      "sale": false,
+      "carat": "0,20"
+    },
+    {
+      "id": 128,
+      "category": "parfum",
+      "brand": "Melis",
+      "name": "Melis Parfüm",
+      "price": 8000,
+      "image": 17,
+      "fast": true,
+      "sale": false,
+      "carat": "0,20"
+    },
+    {
+      "id": 129,
+      "category": "cocuk",
+      "brand": "Zenith",
+      "name": "Zenith Çocuk Kelebek Küpe",
+      "price": 4900,
+      "image": 18,
+      "fast": true,
+      "sale": false,
+      "carat": "0,20"
+    },
+    {
+      "id": 130,
+      "category": "cocuk",
+      "brand": "Anturaj",
+      "name": "Anturaj Çocuk Kelebek Küpe",
+      "price": 6100,
+      "image": 18,
+      "fast": true,
+      "sale": false,
+      "carat": "0,20"
+    },
+    {
+      "id": 131,
+      "category": "cocuk",
+      "brand": "Tulip",
+      "name": "Tulip Çocuk Kelebek Küpe",
+      "price": 7300,
+      "image": 18,
+      "fast": true,
+      "sale": false,
+      "carat": "0,20"
+    },
+    {
+      "id": 132,
+      "category": "cocuk",
+      "brand": "Melis",
+      "name": "Melis Çocuk Kelebek Küpe",
+      "price": 8500,
+      "image": 18,
+      "fast": true,
+      "sale": false,
+      "carat": "0,20"
+    },
+    {
+      "id": 133,
+      "category": "aksesuar",
+      "brand": "Zenith",
+      "name": "Zenith Pırlanta Kol Düğmesi",
+      "price": 5400,
+      "image": 19,
+      "fast": true,
+      "sale": false,
+      "carat": "0,20"
+    },
+    {
+      "id": 134,
+      "category": "aksesuar",
+      "brand": "Anturaj",
+      "name": "Anturaj Pırlanta Kol Düğmesi",
+      "price": 6600,
+      "image": 19,
+      "fast": true,
+      "sale": false,
+      "carat": "0,20"
+    },
+    {
+      "id": 135,
+      "category": "aksesuar",
+      "brand": "Tulip",
+      "name": "Tulip Pırlanta Kol Düğmesi",
+      "price": 7800,
+      "image": 19,
+      "fast": true,
+      "sale": false,
+      "carat": "0,20"
+    },
+    {
+      "id": 136,
+      "category": "aksesuar",
+      "brand": "Melis",
+      "name": "Melis Pırlanta Kol Düğmesi",
+      "price": 9000,
+      "image": 19,
+      "fast": true,
+      "sale": false,
+      "carat": "0,20"
+    },
+    {
+      "id": 137,
+      "category": "forevermark",
+      "brand": "Zenith",
+      "name": "Zenith Forevermark Pırlanta Yüzük",
+      "price": 5900,
+      "image": 0,
+      "fast": true,
+      "sale": false,
+      "carat": "0,20"
+    },
+    {
+      "id": 138,
+      "category": "forevermark",
+      "brand": "Anturaj",
+      "name": "Anturaj Forevermark Pırlanta Yüzük",
+      "price": 7100,
+      "image": 1,
+      "fast": true,
+      "sale": false,
+      "carat": "0,20"
+    },
+    {
+      "id": 139,
+      "category": "forevermark",
+      "brand": "Tulip",
+      "name": "Tulip Forevermark Pırlanta Yüzük",
+      "price": 8300,
+      "image": 2,
+      "fast": true,
+      "sale": false,
+      "carat": "0,20"
+    },
+    {
+      "id": 140,
+      "category": "forevermark",
+      "brand": "Melis",
+      "name": "Melis Forevermark Pırlanta Yüzük",
+      "price": 9500,
+      "image": 3,
+      "fast": true,
+      "sale": false,
+      "carat": "0,20"
     }
   ],
   "categories": [
     {
       "id": "yuzuk",
-      "name": "Yüzük"
+      "name": "Pırlanta Yüzükler"
     },
     {
       "id": "kolye",
-      "name": "Kolye"
+      "name": "Pırlanta Kolyeler"
     },
     {
       "id": "kupe",
-      "name": "Küpe"
+      "name": "Pırlanta Küpeler"
     },
     {
       "id": "bileklik",
-      "name": "Bileklik"
+      "name": "Pırlanta Bileklikler"
     },
     {
       "id": "tektas",
-      "name": "Tektaş"
+      "name": "Tektaş Pırlanta Yüzükler"
     },
     {
       "id": "alyans",
-      "name": "Alyans"
+      "name": "Zen Alyans"
     },
     {
       "id": "baget",
-      "name": "Baget Yüzük"
+      "name": "Baget Pırlantalar"
     },
     {
       "id": "renkli",
@@ -1361,6 +1581,26 @@
     {
       "id": "altin",
       "name": "Altın"
+    },
+    {
+      "id": "erkek",
+      "name": "Erkek"
+    },
+    {
+      "id": "parfum",
+      "name": "Parfüm"
+    },
+    {
+      "id": "cocuk",
+      "name": "Çocuk"
+    },
+    {
+      "id": "aksesuar",
+      "name": "Aksesuar"
+    },
+    {
+      "id": "forevermark",
+      "name": "Forevermark"
     }
   ],
   "brands": [

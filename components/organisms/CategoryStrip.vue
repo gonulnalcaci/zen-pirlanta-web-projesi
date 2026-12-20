@@ -1,13 +1,26 @@
 <script setup lang="ts">
-const { db } = useShop();
+import {
+  ShieldCheck,
+  Gem,
+  Truck,
+  Gift,
+  ScrollText,
+  RotateCcw,
+} from "lucide-vue-next";
+const icons = [ShieldCheck, Gem, Truck, Gift, ScrollText, RotateCcw],
+  benefits = [
+    ["Güvenli", "Alışveriş", "gizlilik"],
+    ["Bakım", "Garantisi", "bakim"],
+    ["Sigortalı", "Teslimat", "teslimat"],
+    ["Özel Şık", "Kutu", "sss"],
+    ["Hologramlı", "Sertifika", "rehber"],
+    ["Kolay", "İade", "iade"],
+  ];
 </script>
 <template>
-  <div class="categories">
-    <CategoryLink
-      v-for="(n, i) in [4, 0, 1, 2, 3, 5, 8, 9]"
-      :key="n"
-      :item="db.categories[n]"
-      :image="[2, 0, 4, 9, 12, 1, 15, 13][i]"
-    />
+  <div class="services">
+    <NuxtLink v-for="([a, b, k], n) in benefits" :key="k" :to="'/bilgi/' + k"
+      ><component :is="icons[n]" /><span>{{ a }}<br />{{ b }}</span></NuxtLink
+    >
   </div>
 </template>

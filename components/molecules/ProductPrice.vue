@@ -5,7 +5,7 @@ defineProps<{ p: Product }>();
 <template>
   <div class="price">
     <del v-if="p.sale"
-      >{{ Math.round(p.price * 1.25).toLocaleString("tr") }} TL</del
+      >{{ Math.round(p.price * 2).toLocaleString("tr") }} TL</del
     >
     <ZenPrice :value="p.price" />
   </div>

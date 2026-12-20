@@ -7,9 +7,10 @@ const model = defineModel<string>();
 </script>
 <template>
   <form class="search row" @submit.prevent="$emit('search')">
-    <ZenInput placeholder="Ne aramıştınız?" v-model="model" /><button
-      aria-label="Ara"
-    >
+    <ZenInput
+      placeholder="Aranacak ürün adı veya kodu"
+      v-model="model"
+    /><button aria-label="Ara">
       <Search />
     </button>
     <div class="drop" v-if="items.length">

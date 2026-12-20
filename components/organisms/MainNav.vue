@@ -1,41 +1,40 @@
 <script setup lang="ts">
-const { db, ui, cat, auth, fav, cart, toast } = useShop();
-function brands(n: number) {
+const { db, ui } = useShop();
+const links = [
+  ["Pırlanta Yüzükler", "yuzuk"],
+  ["Pırlanta Kolyeler", "kolye"],
+  ["Pırlanta Küpeler", "kupe"],
+  ["Pırlanta Bileklikler", "bileklik"],
+  ["Baget Pırlantalar", "baget"],
+  ["Zen Alyans", "alyans"],
+  ["Erkek", "erkek"],
+  ["Forevermark", "forevermark"],
+  ["Saat", "saat"],
+  ["Parfüm", "parfum"],
+  ["Çocuk", "cocuk"],
+  ["Aksesuar", "aksesuar"],
+];
+function brands(id: string) {
   return [
     ...new Set(
-      db.products
-        .filter((x) => x.category === db.categories[n].id)
-        .map((x) => x.brand),
+      db.products.filter((p) => p.category === id).map((p) => p.brand),
     ),
-  ].slice(0, 4);
+  ].slice(0, 5);
 }
 </script>
 <template>
-  <nav>
-    <NuxtLink class="accent" to="/kampanya/firsatlar">Fırsatlar</NuxtLink>
-    <div v-for="n in [4, 0, 1, 2, 3, 5, 9, 8]" :key="n">
-      <NuxtLink :to="'/kategori/' + db.categories[n].id">{{
-        db.categories[n].name
-      }}</NuxtLink>
-      <div class="drop">
-        <NuxtLink :to="'/kategori/' + db.categories[n].id"
-          >Tüm modeller</NuxtLink
+  <nav @click="ui.panel = ''">
+    <div v-for="[name, id] in links" :key="id">
+      <NuxtLink :to="'/kategori/' + id">{{ name }}</NuxtLink>
+      <div class="drop" v-if="brands(id).length">
+        <NuxtLink :to="'/kategori/' + id">Tüm modeller</NuxtLink
         ><NuxtLink
-          v-for="b in brands(n)"
+          v-for="b in brands(id)"
           :key="b"
-          :to="'/kategori/' + db.categories[n].id + '?marka=' + b"
-          >{{ b }} {{ db.categories[n].name }}</NuxtLink
+          :to="'/kategori/' + id + '?marka=' + b"
+          >{{ b }} {{ name }}</NuxtLink
         >
       </div>
     </div>
-    <div>
-      <NuxtLink to="/koleksiyonlar">Koleksiyonlar</NuxtLink>
-      <div class="drop">
-        <NuxtLink v-for="b in db.brands" :key="b" :to="'/marka/' + b">{{
-          b
-        }}</NuxtLink>
-      </div>
-    </div>
-    <NuxtLink to="/kampanya/hediye">Hediye</NuxtLink>
   </nav>
 </template>

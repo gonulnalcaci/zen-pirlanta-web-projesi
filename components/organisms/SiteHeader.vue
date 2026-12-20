@@ -1,45 +1,63 @@
 <script setup lang="ts">
 import {
-  Menu,
   MapPin,
-  Truck,
+  Menu,
   UserRound,
-  Heart,
   ShoppingBag,
+  Heart,
+  Truck,
 } from "lucide-vue-next";
-const { db, ui, cat, auth, fav, cart, toast } = useShop();
-const { q, submit, suggestions } = useSearch();
+const { cart, ui, auth } = useShop(),
+  { q, suggestions, submit } = useSearch();
+const deals = [
+  ["FIRSATLAR", "kampanya/firsatlar"],
+  ["Aynı Gün Kargo", "kampanya/hizli"],
+  ["Çok Satanlar", "kampanya/populer"],
+  ["Hediye Önerileri", "kampanya/hediye"],
+  ["Oval Tektaş Pırlanta Yüzük", "kategori/tektas"],
+  ["Özel Koleksiyonlar", "koleksiyonlar"],
+  ["ZEN HIGH JEWELRY", "marka/Zenith"],
+  ["YENİ GELENLER", "kampanya/yeni"],
+  ["ONLINE ÖZEL", "kampanya/online"],
+];
 </script>
 <template>
   <header>
     <div class="announcement">
-      <NuxtLink to="/bilgi/teslimat"
-        >Ücretsiz ve Sigortalı Kargo　 |　 14 Gün İçinde İade</NuxtLink
+      <NuxtLink to="/bilgi/kart"
+        >Diamond Card ile ilk online alışverişinize %5 indirim!</NuxtLink
       >
     </div>
-    <div class="mast">
-      <div class="row">
-        <button class="mobile" @click="ui.panel = 'menu'" aria-label="Menü">
-          <Menu /></button
-        ><NuxtLink class="row desktop" to="/magazalar"
-          ><MapPin /> Mağazalarımız</NuxtLink
-        ><SearchBox v-model="q" :items="suggestions" @search="submit" />
-      </div>
-      <ZenLogo />
-      <div class="row tools">
-        <NuxtLink class="row desktop" to="/siparis-takip"
-          ><Truck /> Sipariş Takibi</NuxtLink
-        ><button
-          @click="auth.uid ? navigateTo('/hesap/profil') : (ui.panel = 'login')"
-          aria-label="Hesabım"
+    <div class="top">
+      <button class="hamb" aria-label="Menü" @click="ui.panel = 'menu'">
+        <Menu />
+      </button>
+      <ZenLogo /><SearchBox v-model="q" :items="suggestions" @search="submit" />
+      <NuxtLink class="pin" aria-label="Mağazalarımız" to="/magazalar"
+        ><MapPin
+      /></NuxtLink>
+      <NuxtLink class="likes" aria-label="Favorilerim" to="/favoriler"
+        ><Heart
+      /></NuxtLink>
+      <button
+        class="user"
+        aria-label="Hesabım"
+        @click="auth.uid ? navigateTo('/hesap/profil') : (ui.panel = 'login')"
+      >
+        <UserRound />
+      </button>
+      <button class="bag" aria-label="Sepetim" @click="ui.panel = 'cart'">
+        <ShoppingBag /><ClientOnly
+          ><sup v-if="cart.count">{{ cart.count }}</sup></ClientOnly
         >
-          <UserRound /></button
-        ><NuxtLink to="/favoriler" aria-label="Favorilerim"><Heart /></NuxtLink
-        ><button aria-label="Sepetim" @click="ui.panel = 'cart'">
-          <ShoppingBag /><sup
-            ><ClientOnly fallback="0">{{ cart.count }}</ClientOnly></sup
-          >
-        </button>
+      </button>
+      <div class="offers">
+        <NuxtLink
+          v-for="([name, path], i) in deals"
+          :key="name"
+          :to="'/' + path"
+          ><Truck v-if="i === 1" />{{ name }}</NuxtLink
+        >
       </div>
     </div>
     <MainNav class="desktop" />

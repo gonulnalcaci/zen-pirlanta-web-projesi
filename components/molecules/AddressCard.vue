@@ -7,8 +7,10 @@ defineEmits(["edit", "remove"]);
   <div class="box">
     <b>{{ a.name }}</b>
     <p>{{ a.street }}, {{ a.city }}</p>
-    <ZenNote>{{ a.phone }}</ZenNote
-    ><ZenRule /><button @click="$emit('edit')">Düzenle</button> ·
+    <ZenNote>{{ a.phone }}</ZenNote><ZenRule /><button @click="$emit('edit')">
+      Düzenle
+    </button>
+    ·
     <button @click="$emit('remove')">Sil</button>
   </div>
 </template>

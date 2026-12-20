@@ -4,7 +4,7 @@ export default defineNuxtConfig({
   nitro: { prerender: { ignore: [/marka=/], concurrency: 1, routes: ["hakkimizda","sss","iletisim","gizlilik","iade","kosullar","teslimat","rehber","bakim","kart"].map(key=>"/bilgi/"+key) } },
   modules: ["@pinia/nuxt"],
   components: [{ path: "~/components", pathPrefix: false }],
-  css: ["~/assets/main.css"],
+  css: ["@fontsource/poppins/400.css","@fontsource/poppins/600.css","~/assets/main.css","~/assets/store.css"],
   typescript: { strict: true },
   runtimeConfig: {
     public: {

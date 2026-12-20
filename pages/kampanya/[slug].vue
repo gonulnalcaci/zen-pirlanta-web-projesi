@@ -4,6 +4,8 @@ const route = useRoute(),
   slug = String(route.params.slug),
   q = String(route.query.q || "").trim(),
   title = new Map([
+    ["yeni", "Yeni Gelenler"],
+    ["online", "Online Özel"],
     ["hediye", "Hediye Önerileri"],
     ["populer", "Çok Satanlar"],
     ["hizli", "Aynı Gün Kargo"],
@@ -12,13 +14,17 @@ const route = useRoute(),
 if (!title) throw createError({ statusCode: 404, fatal: true });
 useSeo(title);
 const list = db.products.filter((p) =>
-  slug === "hediye"
-    ? p.price < 40000
-    : slug === "populer"
-      ? p.id <= 24
-      : slug === "hizli"
-        ? p.fast
-        : p.sale,
+  slug === "yeni"
+    ? p.id > 100
+    : slug === "online"
+      ? p.sale && p.fast
+      : slug === "hediye"
+        ? p.price < 40000
+        : slug === "populer"
+          ? p.id <= 24
+          : slug === "hizli"
+            ? p.fast
+            : p.sale,
 );
 </script>
 <template><ListingView :title="title" :list="list" /></template>
