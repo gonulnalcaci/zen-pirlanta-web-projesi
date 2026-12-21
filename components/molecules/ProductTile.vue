@@ -7,7 +7,7 @@ defineEmits(["like", "peek"]);
   <article>
     <NuxtLink :to="'/urun/' + p.id"
       ><ZenPhoto v-bind="{ image: p.image, name: p.name }" />
-      <div>{{ p.name }}</div>
+      <span v-if="p.sale" class="discount">Net %50 İNDİRİM</span><div class="itemName">{{ p.name }}</div>
       <ProductPrice :p="p" /><ZenNote
         >{{ Math.round(p.price / 3).toLocaleString("tr") }} TL x 3
         taksit</ZenNote
@@ -25,3 +25,4 @@ defineEmits(["like", "peek"]);
     </button>
   </article>
 </template>
+

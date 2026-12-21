@@ -9,7 +9,8 @@
       "name": "0,10 Karat Pırlanta Yüzük",
       "price": 8900,
       "fast": true,
-      "sale": true
+      "sale": true,
+      "style": "Tektaş"
     },
     {
       "id": 2,
@@ -53,7 +54,8 @@
       "name": "0,38 Karat Pırlanta Tektaş Yüzük",
       "price": 64500,
       "fast": true,
-      "sale": false
+      "sale": false,
+      "style": "Tektaş"
     },
     {
       "id": 6,
@@ -64,7 +66,8 @@
       "name": "0,45 Karat Pırlanta Alyans",
       "price": 78400,
       "fast": false,
-      "sale": true
+      "sale": true,
+      "style": "Alyans"
     },
     {
       "id": 7,
@@ -75,7 +78,8 @@
       "name": "0,52 Karat Pırlanta Baget Yüzük",
       "price": 92300,
       "fast": true,
-      "sale": true
+      "sale": true,
+      "style": "Baget"
     },
     {
       "id": 8,
@@ -119,7 +123,8 @@
       "name": "0,80 Karat Pırlanta Yüzük",
       "price": 54900,
       "fast": true,
-      "sale": false
+      "sale": false,
+      "style": "Tektaş"
     },
     {
       "id": 12,
@@ -163,7 +168,8 @@
       "name": "0,11 Karat Pırlanta Tektaş Yüzük",
       "price": 17500,
       "fast": false,
-      "sale": true
+      "sale": true,
+      "style": "Oval"
     },
     {
       "id": 16,
@@ -174,7 +180,8 @@
       "name": "0,18 Karat Pırlanta Alyans",
       "price": 31400,
       "fast": true,
-      "sale": true
+      "sale": true,
+      "style": "Alyans"
     },
     {
       "id": 17,
@@ -185,7 +192,8 @@
       "name": "0,25 Karat Pırlanta Baget Yüzük",
       "price": 45300,
       "fast": true,
-      "sale": false
+      "sale": false,
+      "style": "Baget"
     },
     {
       "id": 18,
@@ -229,7 +237,8 @@
       "name": "0,53 Karat Pırlanta Yüzük",
       "price": 100900,
       "fast": false,
-      "sale": true
+      "sale": true,
+      "style": "Oval"
     },
     {
       "id": 22,
@@ -273,7 +282,8 @@
       "name": "0,81 Karat Pırlanta Tektaş Yüzük",
       "price": 63500,
       "fast": true,
-      "sale": true
+      "sale": true,
+      "style": "Tektaş"
     },
     {
       "id": 26,
@@ -284,7 +294,8 @@
       "name": "0,88 Karat Pırlanta Alyans",
       "price": 77400,
       "fast": true,
-      "sale": false
+      "sale": false,
+      "style": "Alyans"
     },
     {
       "id": 27,
@@ -295,7 +306,8 @@
       "name": "0,95 Karat Pırlanta Baget Yüzük",
       "price": 91300,
       "fast": false,
-      "sale": true
+      "sale": true,
+      "style": "Baget"
     },
     {
       "id": 28,
@@ -339,7 +351,8 @@
       "name": "0,26 Karat Pırlanta Yüzük",
       "price": 53900,
       "fast": true,
-      "sale": true
+      "sale": true,
+      "style": "Tektaş"
     },
     {
       "id": 32,
@@ -383,7 +396,8 @@
       "name": "0,54 Karat Pırlanta Tektaş Yüzük",
       "price": 16500,
       "fast": true,
-      "sale": false
+      "sale": false,
+      "style": "Tektaş"
     },
     {
       "id": 36,
@@ -394,7 +408,8 @@
       "name": "0,61 Karat Pırlanta Alyans",
       "price": 30400,
       "fast": false,
-      "sale": true
+      "sale": true,
+      "style": "Alyans"
     },
     {
       "id": 37,
@@ -405,7 +420,8 @@
       "name": "0,68 Karat Pırlanta Baget Yüzük",
       "price": 44300,
       "fast": true,
-      "sale": true
+      "sale": true,
+      "style": "Baget"
     },
     {
       "id": 38,
@@ -449,7 +465,8 @@
       "name": "0,96 Karat Pırlanta Yüzük",
       "price": 99900,
       "fast": true,
-      "sale": false
+      "sale": false,
+      "style": "Tektaş"
     },
     {
       "id": 42,
@@ -493,7 +510,8 @@
       "name": "0,27 Karat Pırlanta Tektaş Yüzük",
       "price": 62500,
       "fast": false,
-      "sale": true
+      "sale": true,
+      "style": "Tektaş"
     },
     {
       "id": 46,
@@ -504,7 +522,8 @@
       "name": "0,34 Karat Pırlanta Alyans",
       "price": 76400,
       "fast": true,
-      "sale": true
+      "sale": true,
+      "style": "Alyans"
     },
     {
       "id": 47,
@@ -515,7 +534,8 @@
       "name": "0,41 Karat Pırlanta Baget Yüzük",
       "price": 90300,
       "fast": true,
-      "sale": false
+      "sale": false,
+      "style": "Baget"
     },
     {
       "id": 48,
@@ -559,7 +579,8 @@
       "name": "0,69 Karat Pırlanta Yüzük",
       "price": 52900,
       "fast": false,
-      "sale": true
+      "sale": true,
+      "style": "Tektaş"
     },
     {
       "id": 52,
@@ -603,7 +624,8 @@
       "name": "0,97 Karat Pırlanta Tektaş Yüzük",
       "price": 15500,
       "fast": true,
-      "sale": true
+      "sale": true,
+      "style": "Oval"
     },
     {
       "id": 56,
@@ -614,7 +636,8 @@
       "name": "1,04 Karat Pırlanta Alyans",
       "price": 29400,
       "fast": true,
-      "sale": false
+      "sale": false,
+      "style": "Alyans"
     },
     {
       "id": 57,
@@ -625,7 +648,8 @@
       "name": "0,14 Karat Pırlanta Baget Yüzük",
       "price": 43300,
       "fast": false,
-      "sale": true
+      "sale": true,
+      "style": "Baget"
     },
     {
       "id": 58,
@@ -669,7 +693,8 @@
       "name": "0,42 Karat Pırlanta Yüzük",
       "price": 98900,
       "fast": true,
-      "sale": true
+      "sale": true,
+      "style": "Oval"
     },
     {
       "id": 62,
@@ -713,7 +738,8 @@
       "name": "0,70 Karat Pırlanta Tektaş Yüzük",
       "price": 61500,
       "fast": true,
-      "sale": false
+      "sale": false,
+      "style": "Tektaş"
     },
     {
       "id": 66,
@@ -724,7 +750,8 @@
       "name": "0,77 Karat Pırlanta Alyans",
       "price": 75400,
       "fast": false,
-      "sale": true
+      "sale": true,
+      "style": "Alyans"
     },
     {
       "id": 67,
@@ -735,7 +762,8 @@
       "name": "0,84 Karat Pırlanta Baget Yüzük",
       "price": 89300,
       "fast": true,
-      "sale": true
+      "sale": true,
+      "style": "Baget"
     },
     {
       "id": 68,
@@ -779,7 +807,8 @@
       "name": "0,15 Karat Pırlanta Yüzük",
       "price": 51900,
       "fast": true,
-      "sale": false
+      "sale": false,
+      "style": "Tektaş"
     },
     {
       "id": 72,
@@ -823,7 +852,8 @@
       "name": "0,43 Karat Pırlanta Tektaş Yüzük",
       "price": 14500,
       "fast": false,
-      "sale": true
+      "sale": true,
+      "style": "Tektaş"
     },
     {
       "id": 76,
@@ -834,7 +864,8 @@
       "name": "0,50 Karat Pırlanta Alyans",
       "price": 28400,
       "fast": true,
-      "sale": true
+      "sale": true,
+      "style": "Alyans"
     },
     {
       "id": 77,
@@ -845,7 +876,8 @@
       "name": "0,57 Karat Pırlanta Baget Yüzük",
       "price": 42300,
       "fast": true,
-      "sale": false
+      "sale": false,
+      "style": "Baget"
     },
     {
       "id": 78,
@@ -889,7 +921,8 @@
       "name": "0,85 Karat Pırlanta Yüzük",
       "price": 97900,
       "fast": false,
-      "sale": true
+      "sale": true,
+      "style": "Tektaş"
     },
     {
       "id": 82,
@@ -933,7 +966,8 @@
       "name": "0,16 Karat Pırlanta Tektaş Yüzük",
       "price": 60500,
       "fast": true,
-      "sale": true
+      "sale": true,
+      "style": "Tektaş"
     },
     {
       "id": 86,
@@ -944,7 +978,8 @@
       "name": "0,23 Karat Pırlanta Alyans",
       "price": 74400,
       "fast": true,
-      "sale": false
+      "sale": false,
+      "style": "Alyans"
     },
     {
       "id": 87,
@@ -955,7 +990,8 @@
       "name": "0,30 Karat Pırlanta Baget Yüzük",
       "price": 88300,
       "fast": false,
-      "sale": true
+      "sale": true,
+      "style": "Baget"
     },
     {
       "id": 88,
@@ -999,7 +1035,8 @@
       "name": "0,58 Karat Pırlanta Yüzük",
       "price": 50900,
       "fast": true,
-      "sale": true
+      "sale": true,
+      "style": "Tektaş"
     },
     {
       "id": 92,
@@ -1043,7 +1080,8 @@
       "name": "0,86 Karat Pırlanta Tektaş Yüzük",
       "price": 13500,
       "fast": true,
-      "sale": false
+      "sale": false,
+      "style": "Oval"
     },
     {
       "id": 96,
@@ -1054,7 +1092,8 @@
       "name": "0,93 Karat Pırlanta Alyans",
       "price": 27400,
       "fast": false,
-      "sale": true
+      "sale": true,
+      "style": "Alyans"
     },
     {
       "id": 97,
@@ -1065,7 +1104,8 @@
       "name": "1,00 Karat Pırlanta Baget Yüzük",
       "price": 41300,
       "fast": true,
-      "sale": true
+      "sale": true,
+      "style": "Baget"
     },
     {
       "id": 98,
@@ -1109,7 +1149,8 @@
       "name": "0,31 Karat Pırlanta Yüzük",
       "price": 96900,
       "fast": true,
-      "sale": false
+      "sale": false,
+      "style": "Oval"
     },
     {
       "id": 102,
@@ -1153,7 +1194,8 @@
       "name": "0,59 Karat Pırlanta Tektaş Yüzük",
       "price": 59500,
       "fast": false,
-      "sale": true
+      "sale": true,
+      "style": "Tektaş"
     },
     {
       "id": 106,
@@ -1164,7 +1206,8 @@
       "name": "0,66 Karat Pırlanta Alyans",
       "price": 73400,
       "fast": true,
-      "sale": true
+      "sale": true,
+      "style": "Alyans"
     },
     {
       "id": 107,
@@ -1175,7 +1218,8 @@
       "name": "0,73 Karat Pırlanta Baget Yüzük",
       "price": 87300,
       "fast": true,
-      "sale": false
+      "sale": false,
+      "style": "Baget"
     },
     {
       "id": 108,
@@ -1219,7 +1263,8 @@
       "name": "1,01 Karat Pırlanta Yüzük",
       "price": 49900,
       "fast": false,
-      "sale": true
+      "sale": true,
+      "style": "Tektaş"
     },
     {
       "id": 112,
@@ -1263,7 +1308,8 @@
       "name": "0,32 Karat Pırlanta Tektaş Yüzük",
       "price": 12500,
       "fast": true,
-      "sale": true
+      "sale": true,
+      "style": "Tektaş"
     },
     {
       "id": 116,
@@ -1274,7 +1320,8 @@
       "name": "0,39 Karat Pırlanta Alyans",
       "price": 26400,
       "fast": true,
-      "sale": false
+      "sale": false,
+      "style": "Alyans"
     },
     {
       "id": 117,
@@ -1285,7 +1332,8 @@
       "name": "0,46 Karat Pırlanta Baget Yüzük",
       "price": 40300,
       "fast": false,
-      "sale": true
+      "sale": true,
+      "style": "Baget"
     },
     {
       "id": 118,
@@ -1505,7 +1553,8 @@
       "image": 0,
       "fast": true,
       "sale": false,
-      "carat": "0,20"
+      "carat": "0,20",
+      "style": "Tektaş"
     },
     {
       "id": 138,
@@ -1516,7 +1565,8 @@
       "image": 1,
       "fast": true,
       "sale": false,
-      "carat": "0,20"
+      "carat": "0,20",
+      "style": "Tektaş"
     },
     {
       "id": 139,
@@ -1527,7 +1577,8 @@
       "image": 2,
       "fast": true,
       "sale": false,
-      "carat": "0,20"
+      "carat": "0,20",
+      "style": "Oval"
     },
     {
       "id": 140,
@@ -1538,7 +1589,584 @@
       "image": 3,
       "fast": true,
       "sale": false,
-      "carat": "0,20"
+      "carat": "0,20",
+      "style": "Tektaş"
+    },
+    {
+      "id": 141,
+      "category": "yuzuk",
+      "brand": "Zenith",
+      "name": "0,25 Karat Tektaş Pırlanta Yüzük",
+      "style": "Tektaş",
+      "price": 17490,
+      "image": 20,
+      "carat": "0,25",
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 142,
+      "category": "yuzuk",
+      "brand": "Anturaj",
+      "name": "0,49 Karat Tektaş Pırlanta Yüzük",
+      "style": "Tektaş",
+      "price": 31990,
+      "image": 20,
+      "carat": "0,49",
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 143,
+      "category": "yuzuk",
+      "brand": "Tulip",
+      "name": "0,73 Karat Tektaş Pırlanta Yüzük",
+      "style": "Tektaş",
+      "price": 46490,
+      "image": 20,
+      "carat": "0,73",
+      "fast": false,
+      "sale": false
+    },
+    {
+      "id": 144,
+      "category": "yuzuk",
+      "brand": "Anturaj",
+      "name": "0,31 Karat Baget Pırlanta Yüzük",
+      "style": "Baget",
+      "price": 18460,
+      "image": 21,
+      "carat": "0,31",
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 145,
+      "category": "yuzuk",
+      "brand": "Tulip",
+      "name": "0,55 Karat Baget Pırlanta Yüzük",
+      "style": "Baget",
+      "price": 32960,
+      "image": 21,
+      "carat": "0,55",
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 146,
+      "category": "yuzuk",
+      "brand": "Melis",
+      "name": "0,79 Karat Baget Pırlanta Yüzük",
+      "style": "Baget",
+      "price": 47460,
+      "image": 21,
+      "carat": "0,79",
+      "fast": false,
+      "sale": false
+    },
+    {
+      "id": 147,
+      "category": "yuzuk",
+      "brand": "Tulip",
+      "name": "0,37 Karat Tasarım Pırlanta Yüzük",
+      "style": "Tasarım",
+      "price": 19430,
+      "image": 22,
+      "carat": "0,37",
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 148,
+      "category": "yuzuk",
+      "brand": "Melis",
+      "name": "0,61 Karat Tasarım Pırlanta Yüzük",
+      "style": "Tasarım",
+      "price": 33930,
+      "image": 22,
+      "carat": "0,61",
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 149,
+      "category": "yuzuk",
+      "brand": "Luna",
+      "name": "0,85 Karat Tasarım Pırlanta Yüzük",
+      "style": "Tasarım",
+      "price": 48430,
+      "image": 22,
+      "carat": "0,85",
+      "fast": false,
+      "sale": false
+    },
+    {
+      "id": 150,
+      "category": "yuzuk",
+      "brand": "Melis",
+      "name": "0,43 Karat Beştaş Pırlanta Yüzük",
+      "style": "Beştaş",
+      "price": 20400,
+      "image": 23,
+      "carat": "0,43",
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 151,
+      "category": "yuzuk",
+      "brand": "Luna",
+      "name": "0,67 Karat Beştaş Pırlanta Yüzük",
+      "style": "Beştaş",
+      "price": 34900,
+      "image": 23,
+      "carat": "0,67",
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 152,
+      "category": "yuzuk",
+      "brand": "Aura",
+      "name": "0,91 Karat Beştaş Pırlanta Yüzük",
+      "style": "Beştaş",
+      "price": 49400,
+      "image": 23,
+      "carat": "0,91",
+      "fast": false,
+      "sale": false
+    },
+    {
+      "id": 153,
+      "category": "yuzuk",
+      "brand": "Luna",
+      "name": "0,49 Karat Tamtur Pırlanta Yüzük",
+      "style": "Tamtur",
+      "price": 21370,
+      "image": 24,
+      "carat": "0,49",
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 154,
+      "category": "yuzuk",
+      "brand": "Aura",
+      "name": "0,73 Karat Tamtur Pırlanta Yüzük",
+      "style": "Tamtur",
+      "price": 35870,
+      "image": 24,
+      "carat": "0,73",
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 155,
+      "category": "yuzuk",
+      "brand": "Perla",
+      "name": "0,97 Karat Tamtur Pırlanta Yüzük",
+      "style": "Tamtur",
+      "price": 50370,
+      "image": 24,
+      "carat": "0,97",
+      "fast": false,
+      "sale": false
+    },
+    {
+      "id": 156,
+      "category": "yuzuk",
+      "brand": "Aura",
+      "name": "0,55 Karat Yarımtur Pırlanta Yüzük",
+      "style": "Yarımtur",
+      "price": 22340,
+      "image": 25,
+      "carat": "0,55",
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 157,
+      "category": "yuzuk",
+      "brand": "Perla",
+      "name": "0,79 Karat Yarımtur Pırlanta Yüzük",
+      "style": "Yarımtur",
+      "price": 36840,
+      "image": 25,
+      "carat": "0,79",
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 158,
+      "category": "yuzuk",
+      "brand": "Vera",
+      "name": "1,03 Karat Yarımtur Pırlanta Yüzük",
+      "style": "Yarımtur",
+      "price": 51340,
+      "image": 25,
+      "carat": "1,03",
+      "fast": false,
+      "sale": false
+    },
+    {
+      "id": 159,
+      "category": "yuzuk",
+      "brand": "Perla",
+      "name": "0,25 Karat Papatya Pırlanta Yüzük",
+      "style": "Papatya",
+      "price": 23310,
+      "image": 26,
+      "carat": "0,25",
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 160,
+      "category": "yuzuk",
+      "brand": "Vera",
+      "name": "0,49 Karat Papatya Pırlanta Yüzük",
+      "style": "Papatya",
+      "price": 37810,
+      "image": 26,
+      "carat": "0,49",
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 161,
+      "category": "yuzuk",
+      "brand": "Zenith",
+      "name": "0,73 Karat Papatya Pırlanta Yüzük",
+      "style": "Papatya",
+      "price": 52310,
+      "image": 26,
+      "carat": "0,73",
+      "fast": false,
+      "sale": false
+    },
+    {
+      "id": 162,
+      "category": "yuzuk",
+      "brand": "Vera",
+      "name": "0,31 Karat Tria Pırlanta Yüzük",
+      "style": "Tria",
+      "price": 24280,
+      "image": 27,
+      "carat": "0,31",
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 163,
+      "category": "yuzuk",
+      "brand": "Zenith",
+      "name": "0,55 Karat Tria Pırlanta Yüzük",
+      "style": "Tria",
+      "price": 38780,
+      "image": 27,
+      "carat": "0,55",
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 164,
+      "category": "yuzuk",
+      "brand": "Anturaj",
+      "name": "0,79 Karat Tria Pırlanta Yüzük",
+      "style": "Tria",
+      "price": 53280,
+      "image": 27,
+      "carat": "0,79",
+      "fast": false,
+      "sale": false
+    },
+    {
+      "id": 165,
+      "category": "yuzuk",
+      "brand": "Zenith",
+      "name": "0,37 Karat Safir Pırlanta Yüzük",
+      "style": "Safir",
+      "price": 25250,
+      "image": 28,
+      "carat": "0,37",
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 166,
+      "category": "yuzuk",
+      "brand": "Anturaj",
+      "name": "0,61 Karat Safir Pırlanta Yüzük",
+      "style": "Safir",
+      "price": 39750,
+      "image": 28,
+      "carat": "0,61",
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 167,
+      "category": "yuzuk",
+      "brand": "Tulip",
+      "name": "0,85 Karat Safir Pırlanta Yüzük",
+      "style": "Safir",
+      "price": 54250,
+      "image": 28,
+      "carat": "0,85",
+      "fast": false,
+      "sale": false
+    },
+    {
+      "id": 168,
+      "category": "yuzuk",
+      "brand": "Anturaj",
+      "name": "0,43 Karat Zümrüt Pırlanta Yüzük",
+      "style": "Zümrüt",
+      "price": 26220,
+      "image": 29,
+      "carat": "0,43",
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 169,
+      "category": "yuzuk",
+      "brand": "Tulip",
+      "name": "0,67 Karat Zümrüt Pırlanta Yüzük",
+      "style": "Zümrüt",
+      "price": 40720,
+      "image": 29,
+      "carat": "0,67",
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 170,
+      "category": "yuzuk",
+      "brand": "Melis",
+      "name": "0,91 Karat Zümrüt Pırlanta Yüzük",
+      "style": "Zümrüt",
+      "price": 55220,
+      "image": 29,
+      "carat": "0,91",
+      "fast": false,
+      "sale": false
+    },
+    {
+      "id": 171,
+      "category": "yuzuk",
+      "brand": "Tulip",
+      "name": "0,49 Karat Yakut Pırlanta Yüzük",
+      "style": "Yakut",
+      "price": 27190,
+      "image": 30,
+      "carat": "0,49",
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 172,
+      "category": "yuzuk",
+      "brand": "Melis",
+      "name": "0,73 Karat Yakut Pırlanta Yüzük",
+      "style": "Yakut",
+      "price": 41690,
+      "image": 30,
+      "carat": "0,73",
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 173,
+      "category": "yuzuk",
+      "brand": "Luna",
+      "name": "0,97 Karat Yakut Pırlanta Yüzük",
+      "style": "Yakut",
+      "price": 56190,
+      "image": 30,
+      "carat": "0,97",
+      "fast": false,
+      "sale": false
+    },
+    {
+      "id": 174,
+      "category": "yuzuk",
+      "brand": "Melis",
+      "name": "0,55 Karat Renkli Taşlı Pırlanta Yüzük",
+      "style": "Renkli Taşlı",
+      "price": 28160,
+      "image": 31,
+      "carat": "0,55",
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 175,
+      "category": "yuzuk",
+      "brand": "Luna",
+      "name": "0,79 Karat Renkli Taşlı Pırlanta Yüzük",
+      "style": "Renkli Taşlı",
+      "price": 42660,
+      "image": 31,
+      "carat": "0,79",
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 176,
+      "category": "yuzuk",
+      "brand": "Aura",
+      "name": "1,03 Karat Renkli Taşlı Pırlanta Yüzük",
+      "style": "Renkli Taşlı",
+      "price": 57160,
+      "image": 31,
+      "carat": "1,03",
+      "fast": false,
+      "sale": false
+    },
+    {
+      "id": 177,
+      "category": "yuzuk",
+      "brand": "Luna",
+      "name": "0,25 Karat Serçe Parmak Pırlanta Yüzük",
+      "style": "Serçe Parmak",
+      "price": 29130,
+      "image": 32,
+      "carat": "0,25",
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 178,
+      "category": "yuzuk",
+      "brand": "Aura",
+      "name": "0,49 Karat Serçe Parmak Pırlanta Yüzük",
+      "style": "Serçe Parmak",
+      "price": 43630,
+      "image": 32,
+      "carat": "0,49",
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 179,
+      "category": "yuzuk",
+      "brand": "Perla",
+      "name": "0,73 Karat Serçe Parmak Pırlanta Yüzük",
+      "style": "Serçe Parmak",
+      "price": 58130,
+      "image": 32,
+      "carat": "0,73",
+      "fast": false,
+      "sale": false
+    },
+    {
+      "id": 180,
+      "category": "yuzuk",
+      "brand": "Aura",
+      "name": "0,31 Karat Kare Zümrüt Pırlanta Yüzük",
+      "style": "Kare Zümrüt",
+      "price": 30100,
+      "image": 33,
+      "carat": "0,31",
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 181,
+      "category": "yuzuk",
+      "brand": "Perla",
+      "name": "0,55 Karat Kare Zümrüt Pırlanta Yüzük",
+      "style": "Kare Zümrüt",
+      "price": 44600,
+      "image": 33,
+      "carat": "0,55",
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 182,
+      "category": "yuzuk",
+      "brand": "Vera",
+      "name": "0,79 Karat Kare Zümrüt Pırlanta Yüzük",
+      "style": "Kare Zümrüt",
+      "price": 59100,
+      "image": 33,
+      "carat": "0,79",
+      "fast": false,
+      "sale": false
+    },
+    {
+      "id": 183,
+      "category": "yuzuk",
+      "brand": "Perla",
+      "name": "0,37 Karat Damla Pırlanta Yüzük",
+      "style": "Damla",
+      "price": 31070,
+      "image": 34,
+      "carat": "0,37",
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 184,
+      "category": "yuzuk",
+      "brand": "Vera",
+      "name": "0,61 Karat Damla Pırlanta Yüzük",
+      "style": "Damla",
+      "price": 45570,
+      "image": 34,
+      "carat": "0,61",
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 185,
+      "category": "yuzuk",
+      "brand": "Zenith",
+      "name": "0,85 Karat Damla Pırlanta Yüzük",
+      "style": "Damla",
+      "price": 60070,
+      "image": 34,
+      "carat": "0,85",
+      "fast": false,
+      "sale": false
+    },
+    {
+      "id": 186,
+      "category": "yuzuk",
+      "brand": "Vera",
+      "name": "0,43 Karat Markiz Pırlanta Yüzük",
+      "style": "Markiz",
+      "price": 32040,
+      "image": 35,
+      "carat": "0,43",
+      "fast": true,
+      "sale": true
+    },
+    {
+      "id": 187,
+      "category": "yuzuk",
+      "brand": "Zenith",
+      "name": "0,67 Karat Markiz Pırlanta Yüzük",
+      "style": "Markiz",
+      "price": 46540,
+      "image": 35,
+      "carat": "0,67",
+      "fast": false,
+      "sale": true
+    },
+    {
+      "id": 188,
+      "category": "yuzuk",
+      "brand": "Anturaj",
+      "name": "0,91 Karat Markiz Pırlanta Yüzük",
+      "style": "Markiz",
+      "price": 61040,
+      "image": 35,
+      "carat": "0,91",
+      "fast": false,
+      "sale": false
     }
   ],
   "categories": [
@@ -1635,6 +2263,31 @@
       "title": "Zenith Koleksiyonu",
       "subtitle": "ZAMANSIZ BİR IŞILTI",
       "link": "/marka/Zenith"
+    },
+    {
+      "title": "Kış Koleksiyonu",
+      "link": "/kampanya/hediye",
+      "subtitle": "YILBAŞI HEDİYELERİ"
+    },
+    {
+      "title": "Tektaş Pırlantalar",
+      "link": "/kategori/tektas",
+      "subtitle": "EVET"
+    },
+    {
+      "title": "Her An Yanında",
+      "link": "/kategori/saat",
+      "subtitle": "PIRLANTA SAATLER"
+    },
+    {
+      "title": "Yeşilin Işıltısı",
+      "link": "/kategori/yuzuk?model=Zümrüt",
+      "subtitle": "ZÜMRÜT KOLEKSİYONU"
+    },
+    {
+      "title": "Zen Alyans",
+      "link": "/kategori/alyans",
+      "subtitle": "BİRLİKTE BİR ÖMÜR"
     }
   ]
 }

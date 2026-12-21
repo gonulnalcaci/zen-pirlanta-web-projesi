@@ -10,6 +10,7 @@ const { mode } = defineProps<{ mode: "login" | "register" | "reset" }>(),
   error = ref(""),
   busy = ref(false),
   cloud = useRuntimeConfig().public.firebaseKey,
+  emulator = String(useRuntimeConfig().public.firebaseEmulator) === "1",
   app = useNuxtApp();
 async function submit() {
   busy.value = true;
@@ -21,7 +22,11 @@ async function submit() {
       name.value,
     );
     if (mode === "reset") {
-      toast("E-posta kutunuzu kontrol edin");
+      toast(
+        emulator
+          ? "Sıfırlama bağlantısı yerel emülatörde hazırlandı"
+          : "E-posta kutunuzu kontrol edin",
+      );
       return;
     }
     if (ui.panel) ui.panel = "";
@@ -73,7 +78,7 @@ async function submit() {
       >
     </div>
     <button
-      v-if="!cloud && mode === 'login'"
+      v-if="(!cloud || emulator) && mode === 'login'"
       type="button"
       @click="
         email = 'demo@example.test';

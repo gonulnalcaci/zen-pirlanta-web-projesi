@@ -27,7 +27,7 @@ onMounted(() =>
     /><template v-else
       ><NuxtLayout><NuxtPage :page-key="(r) => r.fullPath" /></NuxtLayout
       ><ClientOnly
-        ><OverlayHost />
+        ><OverlayHost /><StoreTools />
         <div role="status" class="notice" v-if="ui.notice">
           {{ ui.notice }}
         </div></ClientOnly

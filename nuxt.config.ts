@@ -1,15 +1,39 @@
 export default defineNuxtConfig({
   compatibilityDate: "2025-04-01",
   devtools: { enabled: false },
-  nitro: { prerender: { ignore: [/marka=/], concurrency: 1, routes: ["hakkimizda","sss","iletisim","gizlilik","iade","kosullar","teslimat","rehber","bakim","kart"].map(key=>"/bilgi/"+key) } },
+  nitro: {
+    prerender: {
+      ignore: [/marka=/, /model=/],
+      concurrency: 1,
+      routes: [
+        "hakkimizda",
+        "sss",
+        "iletisim",
+        "gizlilik",
+        "iade",
+        "kosullar",
+        "teslimat",
+        "rehber",
+        "bakim",
+        "kart",
+      ].map((key) => "/bilgi/" + key),
+    },
+  },
   modules: ["@pinia/nuxt"],
   components: [{ path: "~/components", pathPrefix: false }],
-  css: ["@fontsource/poppins/400.css","@fontsource/poppins/600.css","~/assets/main.css","~/assets/store.css"],
+  css: [
+    "@fontsource/poppins/400.css",
+    "@fontsource/poppins/600.css",
+    "~/assets/main.css",
+    "~/assets/store.css",
+    "~/assets/detail.css",
+  ],
   typescript: { strict: true },
   runtimeConfig: {
     public: {
       api: "http://127.0.0.1:3001",
       firebaseKey: "",
+      firebaseEmulator: "0",
       firebaseProject: "",
       firebaseDomain: "",
     },

@@ -4,8 +4,10 @@ const { db, ui, cat, auth, fav, cart, toast } = useShop();
 const item = cat.get(Number(useRoute().params.id));
 if (!item) throw createError({ statusCode: 404, fatal: true });
 useSeo(item.name);
+const recent = useRecent();
+onMounted(() => recent.remember(item.id));
 const zoom = ref(false),
-  ring = item.image < 4,
+  ring = item.image < 4 || item.image >= 20,
   options = ring
     ? Array.from({ length: 15 }, (_, i) => String(i + 8))
     : item.image === 17

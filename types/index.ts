@@ -8,6 +8,7 @@ export interface Product {
   carat: string;
   fast: boolean;
   sale: boolean;
+  style?: string;
 }
 export interface Category {
   id: string;
@@ -68,7 +69,10 @@ export interface Result<T> {
 export interface Filter {
   q: string;
   brand: string;
-  max: number;
+  max: number | "";
+  min: number | "";
+  styles: string[];
+  carats: number[];
   sort: string;
   page: number;
   fast: boolean;

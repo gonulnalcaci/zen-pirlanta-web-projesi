@@ -2,6 +2,7 @@
 import {
   MapPin,
   Menu,
+  X,
   UserRound,
   ShoppingBag,
   Heart,
@@ -20,17 +21,48 @@ const deals = [
   ["YENİ GELENLER", "kampanya/yeni"],
   ["ONLINE ÖZEL", "kampanya/online"],
 ];
+const messages = [
+  ["Diamond Card ile ilk online alışverişinize %5 indirim!", "kart"],
+  ["Online alışverişlerde 14 gün içinde iade", "iade"],
+  ["Yeni yıla pırlanta ışıltısıyla girin", "rehber"],
+  ["Ücretsiz ve sigortalı kargo", "teslimat"],
+];
+const current = ref(0);
+let timer: ReturnType<typeof setInterval>;
+onMounted(() => {
+  if (!matchMedia("(prefers-reduced-motion: reduce)").matches)
+    timer = setInterval(
+      () => (current.value = (current.value + 1) % messages.length),
+      6500,
+    );
+});
+onUnmounted(() => clearInterval(timer));
+const compact = ref(false);
+function update() {
+  compact.value = window.scrollY > 190;
+}
+onMounted(() => {
+  update();
+  window.addEventListener("scroll", update, { passive: true });
+});
+onUnmounted(() => window.removeEventListener("scroll", update));
 </script>
 <template>
-  <header>
+  <header :class="{ compact }">
+    <SeasonCountdown />
     <div class="announcement">
-      <NuxtLink to="/bilgi/kart"
-        >Diamond Card ile ilk online alışverişinize %5 indirim!</NuxtLink
-      >
+      <NuxtLink :to="'/bilgi/' + messages[current][1]">{{
+        messages[current][0]
+      }}</NuxtLink>
     </div>
     <div class="top">
-      <button class="hamb" aria-label="Menü" @click="ui.panel = 'menu'">
-        <Menu />
+      <button
+        class="hamb"
+        aria-label="Menü"
+        :aria-expanded="ui.panel === 'menu'"
+        @click="ui.panel = ui.panel === 'menu' ? '' : 'menu'"
+      >
+        <X v-if="ui.panel === 'menu'" /><Menu v-else />
       </button>
       <ZenLogo /><SearchBox v-model="q" :items="suggestions" @search="submit" />
       <NuxtLink class="pin" aria-label="Mağazalarımız" to="/magazalar"
@@ -46,7 +78,7 @@ const deals = [
       >
         <UserRound />
       </button>
-      <button class="bag" aria-label="Sepetim" @click="ui.panel = 'cart'">
+      <button class="bag" aria-label="Sepetim" @click="navigateTo('/sepet')">
         <ShoppingBag /><ClientOnly
           ><sup v-if="cart.count">{{ cart.count }}</sup></ClientOnly
         >
