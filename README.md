@@ -1,6 +1,6 @@
 # Zen Studio · Web Programlama
 
-[Zen Pırlanta](https://www.zenpirlanta.com/) geniş ürün ağacı, koleksiyonları ve çok adımlı alışveriş akışı nedeniyle seçildi. Yalnızca yerel eğitim demosudur. Gerçek satış, stok, kargo ve ödeme yoktur. Siteye ait logo veya fotoğraf alınmadı.
+[Zen Pırlanta](https://www.zenpirlanta.com/) geniş ürün ağacı, koleksiyonları ve çok adımlı alışveriş akışı nedeniyle seçildi. Yalnızca yerel eğitim demosudur. Gerçek satış, stok, kargo ve ödeme yoktur. Uygulama özgün görseller kullanır. Demo videosunda karşılaştırma amacıyla referans ekranları da yer alır.
 
 ## Kurulum
 
@@ -12,7 +12,24 @@ Node.js 26.15.0 ve npm ile test edildi. TypeScript API doğrudan Node ile çalı
 
 Yerel oturumda giriş penceresinde **Demo bilgilerini doldur** seçeneği bulunur. Hesap demo@example.test, şifre Demo1234 ve örnek sipariş Z1001. Yerel depolama yalnızca test içindir. Gerçek parola, kart veya kişisel bilgi girmeyin. Adres denemesi için 05000000000 ve Örnek Sokak 12 kullanılabilir. Ödeme test kodu 1234. Sipariş kaydı oturumdaki kullanıcıya aittir.
 
-## Firebase
+## Firebase Emulator Suite ile yerel doğrulama
+
+http://127.0.0.1:3033/ adresindeki sürüm bu oturumda gerçek Firebase SDK’sı ve yerel emülatörler ile çalışır. Yukarıdaki demo hesabı ve sipariş geçerlidir. Emülatörler yeniden başlatılınca demo verilerini yeniden oluşturun. Varsayılan yerel mod bu adımları gerektirmez.
+
+1. Java 17 ile test edildi. Proje kökünde `npx firebase-tools@13.35.1 emulators:start --project demo-zen-local --only auth,firestore` komutunu çalıştırın.
+2. Ayrı terminalde `npm run firebase` çalıştırın. Bu işlem yalnızca demo-zen-local üzerinde deneme hesaplarını hazırlar, örnek kayıtları sıfırlar ve erişim kurallarını kontrol eder. Yetkisiz yazma testinde PERMISSION_DENIED beklenir. Testin sonunda OK görünür.
+3. Aşağıdaki ayarları .env dosyasına ekleyin. API açıkken Nuxt’u yeniden başlatın. Sıfırlama bağlantısı emülatör terminalinde görüntülenir.
+
+```dotenv
+NUXT_PUBLIC_FIREBASE_KEY=demo-only
+NUXT_PUBLIC_FIREBASE_PROJECT=demo-zen-local
+NUXT_PUBLIC_FIREBASE_DOMAIN=demo-zen-local.firebaseapp.com
+NUXT_PUBLIC_FIREBASE_EMULATOR=1
+```
+
+## Firebase bulut bağlantısı
+
+Bulut için emülatör değerini 0 yapın.
 
 .env.example dosyasını .env olarak kopyalayın. Kendi Firebase web uygulamanızdaki apiKey, projectId ve authDomain değerlerini ilgili üç NUXT_PUBLIC_FIREBASE alanına girin. Yönetici anahtarı kullanmayın. Authentication içinde e-posta ve parola girişini, Firestore veritabanını ve yerel test alan adını etkinleştirin. firestore.rules kurallarını kendi eğitim projenize uygulayın. Sunucuyu yeniden başlatın. Bu modda yeni bir deneme hesabı oluşturun. Yerel örnek hesap buluta aktarılmaz. users, carts, favorites, addresses, orders ve reviews koleksiyonları kullanıcı kimliğine göre ayrılır. Şifre sıfırlama e-postası yalnızca Firebase modunda gönderilir.
 
@@ -20,21 +37,31 @@ Yerel oturumda giriş penceresinde **Demo bilgilerini doldur** seçeneği bulunu
 
 | Tür | Rotalar | Gerekçe |
 |---|---|---|
-| SSR | /, /arama, /kategori/[slug], /marka/[slug], /kampanya/[slug], /urun/[id], /koleksiyonlar, /magazalar, /favoriler, /siparis-takip | HTML ilk istekte hazırdır. Kişisel alanlar istemcide açılır. |
+| SSR | /, /arama, /kategori/[slug], /marka/[slug], /kampanya/[slug], /urun/[id], /rehber/[slug], /hediye/[slug], /koleksiyonlar, /magazalar, /favoriler, /siparis-takip | HTML ilk istekte hazırdır. Kişisel alanlar istemcide açılır. |
 | SSG | /bilgi/ altında hakkimizda, sss, iletisim, gizlilik, iade, kosullar, teslimat, rehber, bakim, kart | Nadiren değişen içerik derlemede üretilir. |
 | CSR | /uyelik/ altında giris, kayit, sifre · /hesap/ altında profil, adresler, favoriler, yorumlar, siparisler, siparis/[id] · /sepet · /odeme/ altında adres, kargo, odeme, onay | Oturuma ve tarayıcıdaki sepete bağlı ekranlar. |
 | Hata | error.vue | 404 ve genel hata görünümü. |
 
-- pages rotaları, layouts dört sayfa iskeletini, components ise atoms, molecules ve organisms katmanlarını içerir.
+- pages rotaları, layouts beş sayfa iskeletini, components ise atoms, molecules ve organisms katmanlarını içerir.
 - stores beş Pinia deposunu, composables ortak mantığı, middleware erişim kontrollerini, types veri sözleşmelerini içerir.
-- app.vue Express üzerinden katalog alır. server-api/data.json 140 ürün, 15 kategori, 8 marka ve 5 örnek mağaza içerir. Arayüz filtreleri küçük katalog üzerinde istemcide çalışır. API aynı zamanda /products ve /search uçlarında q, category, brand, min, max, page, limit ve sort=asc|desc parametrelerini destekler.
+- app.vue Express üzerinden katalog alır. server-api/data.json 188 ürün, 15 kategori, 8 marka ve 5 örnek mağaza içerir. Arayüz filtreleri küçük katalog üzerinde istemcide çalışır. API aynı zamanda /products ve /search uçlarında q, category, brand, min, max, page, limit ve sort=asc|desc parametrelerini destekler.
 - plugins/firebase.client.ts oturum ve kayıt işlemlerini yürütür. public klasöründe üretilmiş görseller bulunur.
 
 ## Doğrulama
 
 API açıkken `npm test`, `npm run check`, `npm run generate` ve `npm run build` komutlarını sırayla kullanın. Son iki komut aynı çıktı dizinini kullanır. Üretim için build ardından `node .output/server/index.mjs` çalıştırın. Çalışan sitenin bağlantı testi `npm run links` ile yapılır. Varsayılan adres localhost:3000, PowerShell'de farklı adres için önce `$env:SITE='http://127.0.0.1:3031'` yazın.
 
+## Ekranlar ve deneme
+
+36 sayfa dosyası, 5 layout, 16 atom, 13 molekül, 19 organizma, 5 Pinia deposu, 8 composable dosyası ve 3 middleware bulunur. Ürün listeleri Model, Karat, Koleksiyon, Hızlı Kargo ve fiyat aralığı ile daraltılır. Filtreler Uygula ile geçerli olur.
+
+- Yüzük menüsünde Zümrüt seçin. Üç sonuç gelir. Hızlı Kargo seçeneğini uygulayın. Tek sonuç kalır.
+- Ürün 168 için 12 numarayı seçip sepete ekleyin. Miktarı ikiye çıkardığınızda toplam 52.440 TL olur.
+- Teslimat adresi ve kargoyu seçin. Test kodunu girip simülasyonu onaylayın. Sipariş numarasını not edin, sipariş geçmişinde yenileme sonrasında aynı toplamı kontrol edin.
+- Aralık ayının 3–31. günlerinde geri sayım bandı görünür. Kapatma seçimi sekmede hatırlanır. Çerez tercihlerinde ürün geçmişi isteğe bağlıdır.
+- Rehber yolları olcu, baget, renk, sertifika ve elmas. Hediye yolları anne, baba, sevgili, dogum, yildonumu, yilbasi ve mezuniyet. Kampanyalar firsatlar, hizli, populer, hediye, yeni ve online. Diğer dinamik değerler server-api/data.json içindedir.
+
 ## Sınırlar
 
-İkinci sürümde canlı ana sayfa, yüzük listesi ve ürün detayı görsel olarak incelendi. Üyelik ekranları, özel kampanyalar, alt menüler ve tüm canlı içerik için birebir eşleşme garanti edilmez. Fotoğraflar 20 örnek modelle sınırlı. Galeride tam görünüm ve yakın plan var. Demo.mp4 ilk sürümde tarayıcıdan alınan aşama görüntülerinden oluşur, referansla yan yana çekim yoktur. Bulut bağlantısı, parola e-postası ve uzak depo erişimi doğrulanmadı. Git geçmişi test edilen çalışmanın mantıksal parçalarına göre sonradan düzenlendi. Proje yayımlanmadı.
+Referansın güncel tüm ürünleri, videoları, her kampanya içeriği, özel hesap ekranları ve üçüncü taraf servisleri birebir çoğaltılmadı. 36 model görseli farklı ürünlerde yeniden kullanılır. Galeri tam görünüm ve yakın plan sunar. Yardım paneli yerel bağlantılardan oluşur. Bülten, ödeme, stok ve kargo simülasyondur. Firebase Authentication ve Firestore yerel emülatörlerle test edildi. Bulut projesi ve gerçek e-posta gönderimi doğrulanmadı. Demo.mp4 anlatım başlıklarıyla tarayıcı karelerinden oluşturuldu. Video ilk dört bölümde hedef siteyi ve uygulamayı karşılaştırır. Yerel Git geçmişinin ilk bölümünde test edilen çalışma sonradan işlevsel parçalara ayrıldı. Dışarıya yükleme veya herkese açık yayın yapılmadı.
 

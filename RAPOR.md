@@ -10,9 +10,16 @@ En belirgin teknik sorun, aynı kategoriye giden filtreli bağlantıların Windo
 
 ## Yapay zekânın katkısı ve sınırları
 
-Codex dosya yapısını, örnek veriyi, Vue bileşenlerini, kullanıcı veri katmanını ve testleri üretti. ImageGen özgün ürün fotoğrafları sağladı. İlk bağımlılık seçimi ve otomatik içe aktarımlar hatalıydı. Kurulum ve tip kontrolleri bu sorunları ortaya çıkardı. Referansın doğrulama ekranı bağımsız görsel karşılaştırmayı sınırladı. Kişisel ekranlar şartnamedeki akışlara göre tasarlandı.
+Codex dosya yapısını, örnek veriyi, Vue bileşenlerini, kullanıcı veri katmanını ve testleri üretti. ImageGen özgün ürün fotoğrafları sağladı. İlk bağımlılık seçimi ve otomatik içe aktarımlar hatalıydı. Kurulum ve tip kontrolleri bu sorunları ortaya çıkardı. İlk denemede erişim sınırlıydı. Uygulama içi tarayıcı sonraki incelemelerde ana sayfa, kategori, menü, filtre, ürün detayı ve boş sepetin görsel karşılaştırılmasını sağladı.
 
-## Sonuç
+## Doğrulama sonuçları
 
-Chrome ile 390, 768 ve 1440 piksel genişlikleri kontrol edildi. Demo oturumu ile ürün arama, filtre, boyut seçimi, sepet miktarı, teslimat, ödeme ve sipariş detayı denendi. API testleri ve 205 yerel URL kontrolü geçti. Bulut hesabı ile doğrulama ve hedef siteyle yan yana video karşılaştırması açık kaldı. Uygulama eğitim amaçlıdır.
+- Yüzük menüsünden zümrüt seçildiğinde üç ürün döndü. Hızlı kargo filtresi tek ürün bıraktı. İki adet ürünün toplamı 52.440 TL oldu.
+- Firestore ve Authentication emülatörleriyle altı koleksiyon test edildi. İkinci kullanıcının ilk kullanıcının belgelerine okuma ve yazma istekleri reddedildi.
+- Tarayıcıda ilk bulut SDK oturum denemesi, ayar tipindeki fark yüzünden başarısız oldu. Ayar düzeltildikten sonra deneme hesabından sipariş tamamlandı. Yenileme sonrasında sipariş numarası ve tutarı tekrar doğrulandı.
+- Temiz kurulumda yedi otomatik test geçti. Üretim derlemesi, tip denetimi ve statik üretim tamamlandı. Her iki yerel yapılandırmada 323 adres ve geçersiz ürün senaryosu kontrol edildi.
+
+## Kapsam
+
+36 sayfa dosyası ve 188 örnek ürün bulunuyor. Karşılaştırma videosu referansın ve yerel projenin tarayıcı görüntülerini içerir. Canlı katalog, bütün özel ekranlar ve gerçek dış servisler için birebir eşleşme doğrulanmadı. Proje yalnızca eğitim ve yerel gösterim amaçlıdır.
 

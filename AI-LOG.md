@@ -23,3 +23,18 @@ Araçlar Codex, Node.js, ImageGen, Chrome, Playwright ve FFmpeg. Kullanıcı ist
 
 ## İkinci sürüm
 Kullanıcı daha yakın bir eşleşme istedi. Codex uygulama içi tarayıcıda canlı mağazanın dar ve geniş ekranlarını inceleyebildi. ImageGen ile portre, kış vitrini ve dört katalog görseli üretildi. Başlık, menüler, ürün kartları, hizmet şeridi ve detay sayfası değiştirildi. İlk sürümün videosu güncel tasarımı göstermiyor.
+
+## Üçüncü inceleme ve doğrulamalar
+
+Öğrenci referansla tekrar karşılaştırma ve rubrik kontrolleri istedi. Aşağıdaki düzeltmeler Codex tarafından yapıldı.
+
+1. Canlı menüde 7 sütun ve ikinci satırdaki taş çeşitleri görüldü. ImageGen ile üretilen 16 yüzük görseli kullanılarak 48 katalog kaydı eklendi. Menü bağlantıları filtre sorgularına bağlandı.
+2. Mobil menünün ilk uygulaması tüm ekranı kaplıyordu. Gerçek örnekte başlığın altında açıldığı görüldü. Panel boyutu ve kategori açma davranışı değiştirildi.
+3. Fiyat, karat, kategori ve gönderim seçimi ayrı bir taslakta tutuldu. Zümrüt ve hızlı kargo birlikte denendi. 3 sonuçtan 1 ürüne inildi.
+4. Referansta ikinci ziyarette görülen aralık sayacı eklendi. Sayaç tarayıcı saatine göre çalışır. Üçüncü taraf çerez hizmeti yerine yerel tercih kaydı kullanıldı.
+5. Firebase CLI ve Java ile iki emülatör başlatıldı. Firebase SDK testi 6 koleksiyonda kullanıcı erişimini ve farklı hesapla erişimin reddedildiğini doğruladı.
+6. İlk tarayıcı oturumu başarısız oldu. Nuxt çalışma zamanında emülatör bayrağı sayı olarak geldi. Ayar metne dönüştürülüp demo proje denetimi eklendi. Giriş ve siparişin yenileme sonrası kalıcılığı tekrar denendi.
+7. Temiz bir dizinde npm ci, yedi test ve statik üretim çalıştı. Nuxt 425 rota ve veri çıktısı üretti. Bunlar benzersiz sayfa sayısı değildir.
+8. Bağlantı denetimi hem yerel hem Firebase emülatörlü sürümde 323 adresi taradı. Geçersiz ürünün 404 verdiği kontrol edildi.
+9. Uygulama içi tarayıcı, Sharp ve FFmpeg ile yan yana ekranların ve alışveriş adımlarının yer aldığı güncel demo hazırlandı. Önceki sürüm videosu değiştirildi.
+
