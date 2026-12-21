@@ -45,3 +45,8 @@ Kullanıcı ana giriş ekranındaki eksiklerin tamamlanmasını ve yeniden kontr
 
 Tarayıcıda üçüncü slayt, sosyal ürün penceresi ve açılır rehber denendi. Mobil incelemede fiyatların satıra bölündüğü görüldü ve CSS başlık seçicisi daraltıldı. İki yerel yapılandırmada 336 adres, 54 medya dosyası ve geçersiz ürün yanıtı denetlendi. HTTP yanıtı tek başına oturum gerektiren her etkileşimi doğrulamaz.
 
+
+## Hizmet açıklamaları
+
+Kullanıcının ekran görüntüsüne göre altı hizmete kırmızı üst kenarlı açıklama kutusu eklendi. Önceki kaydırma alanı kutuları kesebileceği için dar ekranda üç sütunlu düzen kullanıldı. Klavye odağı, Escape ve dokunmatik kullanım için ayrı davranışlar tanımlandı.
+

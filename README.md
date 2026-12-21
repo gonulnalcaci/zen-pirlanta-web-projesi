@@ -37,8 +37,8 @@ Bulut için emülatör değerini 0 yapın.
 
 | Tür | Rotalar | Gerekçe |
 |---|---|---|
-| SSR | /, /arama, /kategori/[slug], /marka/[slug], /kampanya/[slug], /urun/[id], /rehber/[slug], /hediye/[slug], /koleksiyonlar, /magazalar, /favoriler, /siparis-takip | HTML ilk istekte hazırdır. Kişisel alanlar istemcide açılır. |
-| SSG | /bilgi/ altında hakkimizda, sss, iletisim, gizlilik, iade, kosullar, teslimat, rehber, bakim, kart | Nadiren değişen içerik derlemede üretilir. |
+| SSR | /, /arama, /kategori/[slug], /marka/[slug], /kampanya/[slug], /urun/[id], /rehber/[slug], /hediye/[slug], /koleksiyonlar, /magazalar, /favoriler, /siparis-takip, /garanti, /sosyal-medya, /kesim/[slug] | HTML ilk istekte hazırdır. Kişisel alanlar istemcide açılır. |
+| SSG | /bilgi/ altında hakkimizda, sss, iletisim, gizlilik, iade, kosullar, teslimat, rehber, bakim, kart, odeme | Nadiren değişen içerik derlemede üretilir. |
 | CSR | /uyelik/ altında giris, kayit, sifre · /hesap/ altında profil, adresler, favoriler, yorumlar, siparisler, siparis/[id] · /sepet · /odeme/ altında adres, kargo, odeme, onay | Oturuma ve tarayıcıdaki sepete bağlı ekranlar. |
 | Hata | error.vue | 404 ve genel hata görünümü. |
 
@@ -69,4 +69,7 @@ Referansın güncel tüm ürünleri, videoları, her kampanya içeriği, özel h
 ## Ana sayfanın son sürümü
 
 Sekiz kampanya bandı, dört kesim sayfası, ürün pencereli sosyal galeri, üç rehber kartı ve açılır bilgi bölümü eklendi. Üçüncü slaytta özgün görsel, kar animasyonu ve isteğe bağlı müzik var. Garanti kaydı örneği Z168 koduyla tarayıcıda denenebilir. Sosyal simgeler yerel seçkiye açılır. Set ve charm sayfaları örnek katalogdaki tamamlayıcı ürünleri ve bileklikleri listeler. Demo.mp4 bu düzenlemelerden önceki sürümü gösterir.
+
+
+Ana sayfadaki hizmet açıklamaları fareyle veya klavye odağıyla açılır. Dokunmatik ekranda ilk dokunuş açıklamayı, ikincisi bilgi sayfasını açar.
 
