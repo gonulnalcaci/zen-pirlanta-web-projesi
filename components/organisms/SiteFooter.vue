@@ -1,11 +1,34 @@
 <script setup lang="ts">
+import {
+  Facebook,
+  Instagram,
+  Youtube,
+  Linkedin,
+  Twitter,
+  Pin,
+} from "lucide-vue-next";
+const channels = [Facebook, Instagram, Youtube, Twitter, Pin, Linkedin];
+const labels = [
+  "Facebook",
+  "Instagram",
+  "YouTube",
+  "X",
+  "Pinterest",
+  "LinkedIn",
+];
+const channel = ref(-1);
+
 const { ui, toast } = useShop();
 const groups = [
   {
     title: "ZEN Pırlanta",
     links: [
       ["Kurumsal", "bilgi/hakkimizda"],
+      ["Pırlanta Rehberi", "bilgi/rehber"],
       ["Kampanyalar", "kampanya/firsatlar"],
+      ["İşlem Rehberi", "bilgi/odeme"],
+      ["Garanti Kaydı", "garanti"],
+      ["Sosyal Medya", "sosyal-medya"],
       ["Mağazalar", "magazalar"],
       ["Özel Koleksiyonlar", "koleksiyonlar"],
       ["Diamond Card", "bilgi/kart"],
@@ -15,6 +38,7 @@ const groups = [
   {
     title: "Müşteri Hizmetleri",
     links: [
+      ["Ödeme Seçenekleri", "bilgi/odeme"],
       ["Gizlilik İlkeleri", "bilgi/gizlilik"],
       ["Kullanım Şartları", "bilgi/kosullar"],
       ["Sık Sorulan Sorular", "bilgi/sss"],
@@ -91,17 +115,33 @@ onMounted(() => {
         ($event.target as HTMLFormElement).reset();
       "
     >
+      <div class="network">
+        <button
+          v-for="(icon, n) in channels"
+          :key="n"
+          type="button"
+          :aria-label="labels[n]"
+          @click="channel = channel === n ? -1 : n"
+        >
+          <component :is="icon" />
+        </button>
+        <div v-if="channel !== -1" class="networkMenu">
+          <NuxtLink to="/sosyal-medya" @click="channel = -1"
+            >{{ labels[channel] }} • Takıları incele ›</NuxtLink
+          >
+        </div>
+      </div>
       <strong>E-Bülten</strong
       ><input
         aria-label="Ad Soyad"
         required
-        placeholder="Ad Soyad"
+        placeholder="Adınız Soyadınız"
         minlength="3"
       /><input
         aria-label="E-posta"
         type="email"
         required
-        placeholder="Örnek e-posta"
+        placeholder="E-posta adresiniz"
       /><button>KAYDET</button>
     </form>
     <div class="footgrid">
@@ -115,6 +155,23 @@ onMounted(() => {
         ><img src="/style.webp" alt="Koleksiyonları incele" /><b>Zen Style</b
         >Koleksiyonu incele ›</NuxtLink
       >
+    </div>
+    <div class="partnerStrip">
+      <NuxtLink
+        v-for="p in [
+          'VISA',
+          'Mastercard',
+          'TROY',
+          'Bonus',
+          'World',
+          'Maximum',
+          'Axess',
+          'Paraf',
+        ]"
+        :key="p"
+        to="/bilgi/odeme"
+        >{{ p }}</NuxtLink
+      ><NuxtLink to="/bilgi/iletisim">Misafir İlişkileri ›</NuxtLink>
     </div>
     <div class="footline">
       <ZenLogo /><small>© 2026 • Eğitim projesi. Gerçek satış yapılmaz.</small

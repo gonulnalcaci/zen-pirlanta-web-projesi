@@ -1,0 +1,419 @@
+.hero.slide1 {
+  background: #f6f6f6 url(/delivery.webp) left center/cover no-repeat;
+  background-blend-mode: normal;
+  color: #870020;
+}
+.slide1 .copy {
+  margin-left: auto;
+}
+.hero.slide2 {
+  background: #180a11 url(/ballet.webp) center/cover no-repeat;
+  background-blend-mode: normal;
+}
+.hero.slide5,
+.hero.slide7 {
+  background: #070707 linear-gradient(90deg, #070707 42%, transparent 65%);
+  background-blend-mode: normal;
+}
+.hero.slide5 {
+  background-image:
+    linear-gradient(90deg, #070707 42%, transparent 65%), url(/watch.webp);
+}
+.hero.slide7 {
+  background-image:
+    linear-gradient(90deg, #070707 42%, transparent 65%), url(/bands.webp);
+}
+.hero.slide5,
+.hero.slide7 {
+  background-repeat: no-repeat;
+  background-position:
+    center,
+    right center;
+  background-size:
+    cover,
+    55% auto;
+}
+.snowScene {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+.snowScene i {
+  position: absolute;
+  top: -6%;
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: white;
+  box-shadow: 0 0 5px white;
+  animation: flake linear infinite;
+}
+@keyframes flake {
+  to {
+    top: 105%;
+    transform: translateX(24px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .snowScene i {
+    display: none;
+  }
+}
+.sound {
+  position: absolute;
+  bottom: 12px;
+  right: 15px;
+}
+.sound button {
+  color: white;
+  background: #0007;
+  padding: 9px;
+  border-radius: 50%;
+  display: flex;
+}
+.home > .btn,
+.moreLink {
+  display: inline-block;
+  background: none;
+  border: 0;
+  color: #ab0021;
+  text-decoration: underline;
+  font-size: 14px;
+  padding: 5px;
+  margin: 20px auto;
+  letter-spacing: 0;
+}
+.home > .btn:hover,
+.moreLink:hover {
+  background: none;
+  color: black;
+}
+.campaignWall {
+  display: grid;
+  gap: clamp(12px, 2.4vw, 32px);
+  margin: 30px auto 50px;
+}
+.offerArt {
+  --bg: #70000b;
+  display: flex;
+  position: relative;
+  align-items: center;
+  justify-content: flex-end;
+  color: white;
+  background: var(--bg);
+  aspect-ratio: 3.84;
+  overflow: hidden;
+}
+.offerArt img {
+  position: absolute;
+  inset: 0;
+  width: 57%;
+  height: 100%;
+  object-fit: cover;
+  mask-image: linear-gradient(90deg, black 70%, transparent);
+  transition: transform 0.6s;
+}
+.offerArt:hover img {
+  transform: scale(1.025);
+}
+.offerArt > div {
+  width: 53%;
+  position: relative;
+  display: grid;
+  justify-items: center;
+  gap: 1vw;
+  font-size: 1.45vw;
+}
+.offerArt > div > strong {
+  font: normal 2.65vw Georgia;
+  text-transform: uppercase;
+}
+.offerArt em {
+  font:
+    normal 1vw Poppins,
+    sans-serif;
+  border: 1px solid;
+  padding: 0.65em 2em;
+  letter-spacing: 0.09em;
+  margin-top: 0.6em;
+}
+.art1,
+.art6 {
+  --bg: #410019;
+}
+.art3,
+.art4 {
+  --bg: #e9c8a7;
+  color: #46271b;
+}
+.art5 {
+  --bg: black;
+}
+.art7 {
+  --bg: #970019;
+}
+.art7 strong {
+  font: italic 4vw Georgia;
+  text-transform: none;
+}
+.miniPrices {
+  display: flex;
+  gap: 2vw;
+  font-size: 1.15vw;
+}
+.fancy > div,
+.socialRow,
+.guideLinks {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 2.3vw;
+  margin: 24px auto;
+}
+.fancy a {
+  font-size: 17px;
+}
+.fancy img {
+  width: 100%;
+  display: block;
+  aspect-ratio: 1.5;
+  object-fit: contain;
+  background: white;
+  filter: brightness(0.93);
+  margin-bottom: 12px;
+}
+.socialShow {
+  margin: 55px auto;
+}
+.socialRow button {
+  position: relative;
+  padding: 0;
+  overflow: hidden;
+}
+.socialRow img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+.socialRow span {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  border-radius: 25px;
+  background: #0009;
+  color: white;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+}
+.socialRow svg {
+  width: 18px;
+  height: 18px;
+}
+.socialRow b {
+  display: none;
+  font-size: 12px;
+  padding: 0 8px;
+}
+.socialRow button:is(:hover, :focus-visible) b {
+  display: block;
+}
+.socialShow dialog {
+  margin: auto;
+  border: 0;
+  width: min(93%, 460px);
+  padding: 0;
+}
+.socialShow dialog::backdrop {
+  background: #0008;
+}
+.lookDialog {
+  position: relative;
+  padding: 26px;
+}
+.lookDialog .row {
+  display: flex;
+  align-items: center;
+  text-align: left;
+  border-top: 1px solid #eee;
+  gap: 15px;
+  padding: 10px 0;
+}
+.lookDialog .row > :first-child {
+  width: 28%;
+  flex: none;
+}
+.guideLinks {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  font-size: 14px;
+}
+.guideLinks img,
+.parcel {
+  width: 100%;
+  aspect-ratio: 3/4;
+  object-fit: cover;
+  display: block;
+  margin-bottom: 14px;
+}
+.guideLinks a > span {
+  color: #ae0022;
+  margin-left: 5px;
+  text-decoration: underline;
+}
+.parcel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  color: white;
+  background: linear-gradient(#110c10, #5d001a);
+  font-size: 2.1vw;
+  gap: 1vw;
+}
+.parcel svg {
+  width: 30%;
+  height: auto;
+  stroke-width: 1;
+}
+.homeText {
+  text-align: left;
+  margin: 65px auto 45px;
+  font-size: 14px;
+}
+.homeText h1 {
+  font-size: 36px;
+}
+.homeText h2 {
+  text-decoration: none;
+  margin: 26px 0 10px;
+  text-align: left;
+}
+.homeText p {
+  color: #292929;
+  line-height: 1.7;
+}
+.homeText button {
+  border: 1px solid #bbb;
+  padding: 9px 22px;
+  margin-top: 12px;
+}
+.homeText summary {
+  cursor: pointer;
+  padding: 12px 0;
+}
+.homeText a {
+  text-decoration: underline;
+}
+.network,
+.partnerStrip {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.network {
+  margin-right: auto;
+  position: relative;
+}
+.newsletter .network button {
+  background: none;
+  color: #222;
+  padding: 3px;
+  min-width: 0;
+  border: 0;
+  width: auto;
+  height: auto;
+}
+.networkMenu {
+  position: absolute;
+  bottom: 100%;
+  padding: 10px;
+  background: white;
+  box-shadow: 0 3px 12px #0002;
+}
+.partnerStrip {
+  justify-content: center;
+  font-weight: 600;
+  font-style: italic;
+  color: #363747;
+  padding: 25px 0;
+  border-top: 1px solid #ddd;
+}
+.newsletter {
+  flex-wrap: wrap;
+}
+@media (max-width: 720px) {
+  .hero.slide1 .copy {
+    color: white;
+    margin: 0 auto 12%;
+  }
+  .hero.slide2 {
+    background-position: 50% center;
+  }
+  .hero.slide5,
+  .hero.slide7 {
+    background-size: cover, cover;
+    background-position: center;
+  }
+  .hero.slide5 .copy,
+  .hero.slide7 .copy {
+    padding-bottom: 10%;
+  }
+  .offerArt {
+    aspect-ratio: 2.35;
+  }
+  .offerArt > div > strong {
+    font-size: 4vw;
+  }
+  .offerArt > div {
+    font-size: 2.7vw;
+    padding: 1vw;
+  }
+  .offerArt em,
+  .miniPrices {
+    font-size: 2vw;
+  }
+  .fancy > div,
+  .socialRow {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .guideLinks {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .parcel {
+    font-size: 6vw;
+  }
+  .network {
+    width: 100%;
+    justify-content: center;
+  }
+  .homeText h1 {
+    font-size: 28px;
+  }
+  .homeText h2 {
+    font-size: 22px;
+  }
+}
+
+.miniPrices strong {
+  font:
+    600 1.28em Poppins,
+    sans-serif;
+  white-space: nowrap;
+}
+@media (max-width: 720px) {
+  .miniPrices {
+    gap: 1.2vw;
+    font-size: 2.1vw;
+  }
+  .miniPrices strong {
+    font-size: 1.12em;
+  }
+  .hero.slide1 {
+    background-position: 6% center;
+  }
+  .hero.slide1:before {
+    background: linear-gradient(transparent 28%, #40001cc9);
+  }
+}

@@ -16,6 +16,7 @@ export default defineNuxtConfig({
         "rehber",
         "bakim",
         "kart",
+        "odeme",
       ].map((key) => "/bilgi/" + key),
     },
   },
@@ -27,6 +28,7 @@ export default defineNuxtConfig({
     "~/assets/main.css",
     "~/assets/store.css",
     "~/assets/detail.css",
+    "~/assets/home.css",
   ],
   typescript: { strict: true },
   runtimeConfig: {

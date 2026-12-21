@@ -1,6 +1,15 @@
 <script setup lang="ts">
 const articles = [
   [
+    "karat",
+    [
+      "Karat farkı",
+      "Bir karat 0,2 gramdır. Ağırlık iki katına çıktığında taşın çapı iki katına çıkmaz. Aynı kesimdeki taşları karşılaştırın. Fotoğraftaki el ve yüzükler temsili ölçüdedir.",
+      "/kategori/tektas",
+      20,
+    ],
+  ],
+  [
     "olcu",
     [
       "Yüzük Ölçüsü",
@@ -52,7 +61,12 @@ useSeo(entry[0]);
 </script>
 <template>
   <div class="wrap detail">
-    <ZenPhoto :image="entry[3]" :name="entry[0]" />
+    <img
+      v-if="entry[0] === 'Karat farkı'"
+      style="max-width: 100%"
+      src="/hand.webp"
+      alt="Farklı boylarda tektaşlar"
+    /><ZenPhoto v-else :image="entry[3]" :name="entry[0]" />
     <section>
       <ZenTitle>{{ entry[0] }}</ZenTitle>
       <p>{{ entry[1] }}</p>

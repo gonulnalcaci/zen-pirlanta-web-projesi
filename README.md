@@ -53,7 +53,7 @@ API açıkken `npm test`, `npm run check`, `npm run generate` ve `npm run build`
 
 ## Ekranlar ve deneme
 
-36 sayfa dosyası, 5 layout, 16 atom, 13 molekül, 19 organizma, 5 Pinia deposu, 8 composable dosyası ve 3 middleware bulunur. Ürün listeleri Model, Karat, Koleksiyon, Hızlı Kargo ve fiyat aralığı ile daraltılır. Filtreler Uygula ile geçerli olur.
+40 sayfa dosyası, 5 layout, 16 atom, 13 molekül, 23 organizma, 5 Pinia deposu, 8 composable dosyası ve 3 middleware bulunur. Ürün listeleri Model, Karat, Koleksiyon, Hızlı Kargo ve fiyat aralığı ile daraltılır. Filtreler Uygula ile geçerli olur.
 
 - Yüzük menüsünde Zümrüt seçin. Üç sonuç gelir. Hızlı Kargo seçeneğini uygulayın. Tek sonuç kalır.
 - Ürün 168 için 12 numarayı seçip sepete ekleyin. Miktarı ikiye çıkardığınızda toplam 52.440 TL olur.
@@ -64,4 +64,9 @@ API açıkken `npm test`, `npm run check`, `npm run generate` ve `npm run build`
 ## Sınırlar
 
 Referansın güncel tüm ürünleri, videoları, her kampanya içeriği, özel hesap ekranları ve üçüncü taraf servisleri birebir çoğaltılmadı. 36 model görseli farklı ürünlerde yeniden kullanılır. Galeri tam görünüm ve yakın plan sunar. Yardım paneli yerel bağlantılardan oluşur. Bülten, ödeme, stok ve kargo simülasyondur. Firebase Authentication ve Firestore yerel emülatörlerle test edildi. Bulut projesi ve gerçek e-posta gönderimi doğrulanmadı. Demo.mp4 anlatım başlıklarıyla tarayıcı karelerinden oluşturuldu. Video ilk dört bölümde hedef siteyi ve uygulamayı karşılaştırır. Yerel Git geçmişinin ilk bölümünde test edilen çalışma sonradan işlevsel parçalara ayrıldı. Dışarıya yükleme veya herkese açık yayın yapılmadı.
+
+
+## Ana sayfanın son sürümü
+
+Sekiz kampanya bandı, dört kesim sayfası, ürün pencereli sosyal galeri, üç rehber kartı ve açılır bilgi bölümü eklendi. Üçüncü slaytta özgün görsel, kar animasyonu ve isteğe bağlı müzik var. Garanti kaydı örneği Z168 koduyla tarayıcıda denenebilir. Sosyal simgeler yerel seçkiye açılır. Set ve charm sayfaları örnek katalogdaki tamamlayıcı ürünleri ve bileklikleri listeler. Demo.mp4 bu düzenlemelerden önceki sürümü gösterir.
 

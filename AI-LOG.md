@@ -38,3 +38,10 @@ Kullanıcı daha yakın bir eşleşme istedi. Codex uygulama içi tarayıcıda c
 8. Bağlantı denetimi hem yerel hem Firebase emülatörlü sürümde 323 adresi taradı. Geçersiz ürünün 404 verdiği kontrol edildi.
 9. Uygulama içi tarayıcı, Sharp ve FFmpeg ile yan yana ekranların ve alışveriş adımlarının yer aldığı güncel demo hazırlandı. Önceki sürüm videosu değiştirildi.
 
+
+## Ana sayfanın son karşılaştırması
+
+Kullanıcı ana giriş ekranındaki eksiklerin tamamlanmasını ve yeniden kontrol edilmesini istedi. Codex, uygulama içi tarayıcıda görünen referans ile ana sayfanın bölüm sırasını karşılaştırdı. ImageGen ile özgün kampanya, kesim ve rehber görselleri üretildi. Sekiz kampanya bandı, Zen Fancy, sosyal galeri, karat rehberi, ödeme bilgisi ve yerel garanti formu eklendi. Marka reklamı yerine kar animasyonu ve sentezlenmiş müzik kullanıldı.
+
+Tarayıcıda üçüncü slayt, sosyal ürün penceresi ve açılır rehber denendi. Mobil incelemede fiyatların satıra bölündüğü görüldü ve CSS başlık seçicisi daraltıldı. İki yerel yapılandırmada 336 adres, 54 medya dosyası ve geçersiz ürün yanıtı denetlendi. HTTP yanıtı tek başına oturum gerektiren her etkileşimi doğrulamaz.
+

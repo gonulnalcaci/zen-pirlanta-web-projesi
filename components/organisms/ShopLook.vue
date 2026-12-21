@@ -1,25 +1,43 @@
 <script setup lang="ts">
 import { ChevronLeft, ChevronRight } from "lucide-vue-next";
 const { fav, cat } = useShop();
-const points = [
-  [168, 29, 58],
-  [180, 30, 66],
-  [9, 69, 68],
-  [4, 77, 72],
+const looks = [
+  {
+    img: "/style.webp",
+    alt: "Zümrüt ve pırlanta takılar",
+    points: [
+      [168, 29, 58],
+      [180, 30, 66],
+      [9, 69, 68],
+      [4, 77, 72],
+    ],
+  },
+  {
+    img: "/editorial.webp",
+    alt: "Pırlanta kolye ve küpe",
+    points: [
+      [3, 40, 39],
+      [12, 52, 65],
+    ],
+  },
 ];
-const n = ref(0),
-  item = computed(() => cat.get(points[n.value][0]));
+const slide = ref(0),
+  look = computed(() => looks[slide.value]),
+  points = computed(() => look.value.points),
+  n = ref(0),
+  item = computed(() => cat.get(points.value[n.value][0]));
+function change() {
+  n.value = 0;
+  slide.value = 1 - slide.value;
+}
 </script>
 <template>
   <section class="lookbook">
-    <button aria-label="Önceki mücevher" @click="n = (n + 3) % 4">
+    <button aria-label="Önceki mücevher" @click="change">
       <ChevronLeft />
     </button>
     <div class="model">
-      <img
-        src="/style.webp"
-        alt="Yeşil gömlek üzerinde zümrüt ve pırlanta kombinasyonu"
-      /><button
+      <img :src="look.img" :alt="look.alt" /><button
         v-for="([id, x, y], i) in points"
         :key="id"
         :style="{ left: x + '%', top: y + '%' }"
@@ -43,7 +61,7 @@ const n = ref(0),
       >
       <div class="paging">
         <button
-          v-for="j in 4"
+          v-for="j in points.length"
           :key="j"
           :aria-label="'Takı ' + j"
           :class="{ selected: j === n + 1 }"
@@ -51,7 +69,7 @@ const n = ref(0),
         />
       </div>
     </div>
-    <button aria-label="Sonraki mücevher" @click="n = (n + 1) % 4">
+    <button aria-label="Sonraki mücevher" @click="change">
       <ChevronRight />
     </button>
   </section>
