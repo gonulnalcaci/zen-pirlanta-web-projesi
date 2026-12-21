@@ -43,6 +43,15 @@ export default defineNuxtPlugin(async () => {
       }),
       client = a.getAuth(app),
       db = s.getFirestore(app);
+    if (
+      String(cfg.firebaseEmulator) === "1" ||
+      cfg.firebaseProject.startsWith("demo-")
+    ) {
+      a.connectAuthEmulator(client, "http://127.0.0.1:9099", {
+        disableWarnings: true,
+      });
+      s.connectFirestoreEmulator(db, "127.0.0.1", 8088);
+    }
     const keys = Object.keys(emptyData()) as (keyof Personal)[];
     load = async (id) => {
       const data = emptyData();

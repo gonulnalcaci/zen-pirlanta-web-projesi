@@ -4,13 +4,14 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "node --test tests/catalog.test.mjs",
+    "test": "node --test tests/catalog.test.mjs tests/structure.test.mjs",
     "api": "node server-api/index.ts",
     "dev": "nuxt dev",
     "build": "nuxt build",
     "generate": "nuxt generate",
     "check": "nuxt typecheck",
-    "links": "node tests/routes.mjs"
+    "links": "node tests/routes.mjs",
+    "firebase": "node tests/firebase.mjs"
   },
   "keywords": [],
   "author": "",
