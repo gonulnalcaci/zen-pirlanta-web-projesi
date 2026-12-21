@@ -9,6 +9,7 @@ export interface Product {
   fast: boolean;
   sale: boolean;
   style?: string;
+  featured?: boolean;
 }
 export interface Category {
   id: string;

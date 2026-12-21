@@ -14,17 +14,16 @@ Codex dosya yapısını, örnek veriyi, Vue bileşenlerini, kullanıcı veri kat
 
 ## Doğrulama sonuçları
 
-- Yüzük menüsünden zümrüt seçildiğinde üç ürün döndü. Hızlı kargo filtresi tek ürün bıraktı. İki adet ürünün toplamı 52.440 TL oldu.
+- Yüzük menüsünde güncel katalogda dört zümrüt yüzük var. İkisi hızlı kargoya uygun. İki adet ürünün toplamı 52.440 TL oldu.
 - Firestore ve Authentication emülatörleriyle altı koleksiyon test edildi. İkinci kullanıcının ilk kullanıcının belgelerine okuma ve yazma istekleri reddedildi.
 - Tarayıcıda ilk bulut SDK oturum denemesi, ayar tipindeki fark yüzünden başarısız oldu. Ayar düzeltildikten sonra deneme hesabından sipariş tamamlandı. Yenileme sonrasında sipariş numarası ve tutarı tekrar doğrulandı.
-- Temiz kurulumda yedi otomatik test geçti. Üretim derlemesi, tip denetimi ve statik üretim tamamlandı. Her iki yerel yapılandırmada 336 adres, 54 medya dosyası ve geçersiz ürün senaryosu kontrol edildi.
+- Önceki sürümde temiz kurulumda yedi otomatik test geçti. Üretim derlemesi, tip denetimi ve statik üretim tamamlandı. Her iki yerel yapılandırmada 336 adres, 54 medya dosyası ve geçersiz ürün senaryosu kontrol edildi.
 
 ## Kapsam
 
-40 sayfa dosyası ve 188 örnek ürün bulunuyor. Karşılaştırma videosu referansın ve yerel projenin tarayıcı görüntülerini içerir. Canlı katalog, bütün özel ekranlar ve gerçek dış servisler için birebir eşleşme doğrulanmadı. Proje yalnızca eğitim ve yerel gösterim amaçlıdır.
+40 sayfa dosyası ve 260 örnek ürün bulunuyor. Karşılaştırma videosu referansın ve yerel projenin tarayıcı görüntülerini içerir. Canlı katalog, bütün özel ekranlar ve gerçek dış servisler için birebir eşleşme doğrulanmadı. Proje yalnızca eğitim ve yerel gösterim amaçlıdır.
 
 
 ## Ana sayfanın son sürümü
 
 Sekiz kampanya bandı, dört kesim sayfası, ürün pencereli sosyal galeri, üç rehber kartı ve açılır bilgi bölümü eklendi. Üçüncü slaytta özgün görsel, kar animasyonu ve isteğe bağlı müzik var. Garanti kaydı örneği Z168 koduyla tarayıcıda denenebilir. Sosyal simgeler yerel seçkiye açılır. Set ve charm sayfaları örnek katalogdaki tamamlayıcı ürünleri ve bileklikleri listeler. Demo.mp4 bu düzenlemelerden önceki sürümü gösterir.
-

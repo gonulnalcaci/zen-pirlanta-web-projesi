@@ -50,3 +50,7 @@ Tarayıcıda üçüncü slayt, sosyal ürün penceresi ve açılır rehber denen
 
 Kullanıcının ekran görüntüsüne göre altı hizmete kırmızı üst kenarlı açıklama kutusu eklendi. Önceki kaydırma alanı kutuları kesebileceği için dar ekranda üç sütunlu düzen kullanıldı. Klavye odağı, Escape ve dokunmatik kullanım için ayrı davranışlar tanımlandı.
 
+
+## Görsel kategori menüleri
+
+Kullanıcı, yüzük menüsü örneğine göre ürün çeşitliliği istedi. Codex ve ImageGen ile 72 yeni ürün ve 12 kategoriye özel model bağlantıları hazırlandı. Ürün seçenekleri görsel numarasından bağımsız hale getirildi. İlk çıktıda Türkçe karakterler bozuldu. UTF-8 katalog yeniden üretildi. Yerel ağ bağlantısı kısıtlandığından Express testleri bellek içi isteklerle ve statik üretim yerel JSON ile çalıştırıldı.

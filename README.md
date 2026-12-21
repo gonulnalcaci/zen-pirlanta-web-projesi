@@ -44,7 +44,7 @@ Bulut için emülatör değerini 0 yapın.
 
 - pages rotaları, layouts beş sayfa iskeletini, components ise atoms, molecules ve organisms katmanlarını içerir.
 - stores beş Pinia deposunu, composables ortak mantığı, middleware erişim kontrollerini, types veri sözleşmelerini içerir.
-- app.vue Express üzerinden katalog alır. server-api/data.json 188 ürün, 15 kategori, 8 marka ve 5 örnek mağaza içerir. Arayüz filtreleri küçük katalog üzerinde istemcide çalışır. API aynı zamanda /products ve /search uçlarında q, category, brand, min, max, page, limit ve sort=asc|desc parametrelerini destekler.
+- app.vue Express üzerinden katalog alır. server-api/data.json 260 ürün, 15 kategori, 8 marka ve 5 örnek mağaza içerir. Arayüz filtreleri küçük katalog üzerinde istemcide çalışır. API aynı zamanda /products ve /search uçlarında q, category, brand, min, max, page, limit ve sort=asc|desc parametrelerini destekler.
 - plugins/firebase.client.ts oturum ve kayıt işlemlerini yürütür. public klasöründe üretilmiş görseller bulunur.
 
 ## Doğrulama
@@ -55,7 +55,7 @@ API açıkken `npm test`, `npm run check`, `npm run generate` ve `npm run build`
 
 40 sayfa dosyası, 5 layout, 16 atom, 13 molekül, 23 organizma, 5 Pinia deposu, 8 composable dosyası ve 3 middleware bulunur. Ürün listeleri Model, Karat, Koleksiyon, Hızlı Kargo ve fiyat aralığı ile daraltılır. Filtreler Uygula ile geçerli olur.
 
-- Yüzük menüsünde Zümrüt seçin. Üç sonuç gelir. Hızlı Kargo seçeneğini uygulayın. Tek sonuç kalır.
+- Yüzük menüsünde Zümrüt seçin. Dört sonuç gelir. Hızlı Kargo seçeneğini uygulayın. İki sonuç kalır.
 - Ürün 168 için 12 numarayı seçip sepete ekleyin. Miktarı ikiye çıkardığınızda toplam 52.440 TL olur.
 - Teslimat adresi ve kargoyu seçin. Test kodunu girip simülasyonu onaylayın. Sipariş numarasını not edin, sipariş geçmişinde yenileme sonrasında aynı toplamı kontrol edin.
 - Aralık ayının 3–31. günlerinde geri sayım bandı görünür. Kapatma seçimi sekmede hatırlanır. Çerez tercihlerinde ürün geçmişi isteğe bağlıdır.
@@ -63,7 +63,7 @@ API açıkken `npm test`, `npm run check`, `npm run generate` ve `npm run build`
 
 ## Sınırlar
 
-Referansın güncel tüm ürünleri, videoları, her kampanya içeriği, özel hesap ekranları ve üçüncü taraf servisleri birebir çoğaltılmadı. 36 model görseli farklı ürünlerde yeniden kullanılır. Galeri tam görünüm ve yakın plan sunar. Yardım paneli yerel bağlantılardan oluşur. Bülten, ödeme, stok ve kargo simülasyondur. Firebase Authentication ve Firestore yerel emülatörlerle test edildi. Bulut projesi ve gerçek e-posta gönderimi doğrulanmadı. Demo.mp4 anlatım başlıklarıyla tarayıcı karelerinden oluşturuldu. Video ilk dört bölümde hedef siteyi ve uygulamayı karşılaştırır. Yerel Git geçmişinin ilk bölümünde test edilen çalışma sonradan işlevsel parçalara ayrıldı. Dışarıya yükleme veya herkese açık yayın yapılmadı.
+Referansın güncel tüm ürünleri, videoları, her kampanya içeriği, özel hesap ekranları ve üçüncü taraf servisleri birebir çoğaltılmadı. 108 model görseli farklı ürünlerde yeniden kullanılır. Galeri tam görünüm ve yakın plan sunar. Yardım paneli yerel bağlantılardan oluşur. Bülten, ödeme, stok ve kargo simülasyondur. Firebase Authentication ve Firestore yerel emülatörlerle test edildi. Bulut projesi ve gerçek e-posta gönderimi doğrulanmadı. Demo.mp4 anlatım başlıklarıyla tarayıcı karelerinden oluşturuldu. Video ilk dört bölümde hedef siteyi ve uygulamayı karşılaştırır. Yerel Git geçmişinin ilk bölümünde test edilen çalışma sonradan işlevsel parçalara ayrıldı. Dışarıya yükleme veya herkese açık yayın yapılmadı.
 
 
 ## Ana sayfanın son sürümü
@@ -73,3 +73,7 @@ Sekiz kampanya bandı, dört kesim sayfası, ürün pencereli sosyal galeri, ü�
 
 Ana sayfadaki hizmet açıklamaları fareyle veya klavye odağıyla açılır. Dokunmatik ekranda ilk dokunuş açıklamayı, ikincisi bilgi sayfasını açar.
 
+
+## Görsel kategori menüleri
+
+12 kategoride 71 model bağlantısı bulunur. Model bağlantıları kategori listesini filtreler. Papatya yüzük ayrıca Lotus kampanyasından açılır. Katalog güncellendiğinde Express sunucusunu yeniden başlatın. Express bağlantısı olmayan yerel gösterim için PowerShell'de `$env:NUXT_PUBLIC_API='/api'` ayarlayıp `npm run dev` çalıştırabilirsiniz. Bu seçenek aynı örnek JSON verisini Nuxt üzerinden okur. Varsayılan kullanım Express'tir.

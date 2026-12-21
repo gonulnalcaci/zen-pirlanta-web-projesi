@@ -1,5 +1,16 @@
+import catalogData from "./server-api/data.json";
 export default defineNuxtConfig({
   compatibilityDate: "2025-04-01",
+  hooks: {
+    "nitro:config"(config) {
+      if (config.static && config.prerender) {
+        config.prerender.routes = [
+          ...(config.prerender.routes || []),
+          ...catalogData.products.map((p) => "/urun/" + p.id),
+        ];
+      }
+    },
+  },
   devtools: { enabled: false },
   nitro: {
     prerender: {
@@ -58,3 +69,4 @@ export default defineNuxtConfig({
     "/uyelik/**": { ssr: false },
   },
 });
+

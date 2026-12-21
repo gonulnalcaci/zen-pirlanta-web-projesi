@@ -18,3 +18,12 @@ assert.ok((await get(url+'&page=2')).items.every(x=>!items.some(p=>p.id===x.id))
 test('Tüm okuma uçları',async()=>{for(const path of ['categories','brands','banners','stores','suggestions?q=kolye','fast','campaigns','popular','products/1','related/1'])await get(path)
 assert.equal((await fetch('http://127.0.0.1:3001/products/9999')).status,404)})
 
+
+test('Görsel menüler ve yeni modeller',async()=>{
+const {products}=await get('catalog')
+const models=products.filter(p=>p.featured)
+assert.equal(new Set(models.map(p=>p.image)).size,72)
+assert.equal(new Set(models.map(p=>p.category)).size,12)
+for(const p of models){assert.ok(p.style && p.price>0);assert.equal(models.filter(q=>q.category===p.category&&q.style===p.style).length,1)}
+})
+

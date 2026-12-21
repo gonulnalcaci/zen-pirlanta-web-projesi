@@ -7,14 +7,19 @@ useSeo(item.name);
 const recent = useRecent();
 onMounted(() => recent.remember(item.id));
 const zoom = ref(false),
-  ring = item.image < 4 || item.image >= 20,
+  ring = /Yüzük|Alyans/.test(item.name),
   options = ring
     ? Array.from({ length: 15 }, (_, i) => String(i + 8))
-    : item.image === 17
+    : item.category === "parfum"
       ? ["50 ml", "100 ml"]
-      : item.image === 16
-        ? ["18 cm", "20 cm"]
-        : ["Beyaz Altın", "Sarı Altın", "Rose Altın"],
+      : ["saat", "aksesuar"].includes(item.category) ||
+          /Kalem|Broş|Kol Düğmesi/.test(item.name)
+        ? ["Standart"]
+        : item.name.includes("Kolye")
+          ? ["42 cm", "45 cm"]
+          : /Bileklik|Kelepçe/.test(item.name)
+            ? ["18 cm", "20 cm"]
+            : ["Beyaz Altın", "Sarı Altın", "Rose Altın"],
   size = ref(options[0]);
 </script>
 <template>
@@ -61,11 +66,15 @@ const zoom = ref(false),
         <select v-model="size" aria-label="Seçenek">
           <option v-for="s in options" :key="s" :value="s">
             {{
-              ring ? "Yüzük ölçüsü" : item.image === 17 ? "Hacim" : "Seçenek"
+              ring
+                ? "Yüzük ölçüsü"
+                : item.category === "parfum"
+                  ? "Hacim"
+                  : "Seçenek"
             }}: {{ s }}
           </option>
         </select>
-        <details v-if="item.image !== 17">
+        <details v-if="!['parfum', 'aksesuar', 'saat'].includes(item.category)">
           <summary>Sertifika Bilgileri</summary>
           <p>{{ item.brand }} • Örnek ürün sertifikası Z{{ item.id }}</p>
           <NuxtLink to="/bilgi/rehber">Pırlanta rehberi</NuxtLink>
