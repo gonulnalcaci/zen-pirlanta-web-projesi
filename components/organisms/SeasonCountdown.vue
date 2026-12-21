@@ -36,7 +36,18 @@ onUnmounted(() => clearInterval(timer));
 </script>
 <template>
   <div v-if="clock.length" class="countdown">
-    <NuxtLink to="/kampanya/firsatlar">YENİ YILIN IŞILTISI</NuxtLink>
+    <span class="flakes" aria-hidden="true"
+      ><i
+        v-for="n in 115"
+        :key="n"
+        :style="{
+          left: ((n * 73.3) % 100) + '%',
+          top: ((n * n * 7.17) % 100) + '%',
+          width: 3 + (n % 9) + 'px',
+          filter: 'blur(' + (1 + (n % 4)) + 'px)',
+          animationDelay: -n * 0.31 + 's',
+        }" /></span
+    ><NuxtLink to="/kampanya/firsatlar">YENİ YILIN IŞILTISI</NuxtLink>
     <div v-for="(v, n) in clock" :key="n">
       {{ ["Gün", "Saat", "Dakika", "Saniye"][n] }}<b>{{ v }}</b>
     </div>

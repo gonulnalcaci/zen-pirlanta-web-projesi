@@ -417,3 +417,237 @@
     background: linear-gradient(transparent 28%, #40001cc9);
   }
 }
+
+.countdown {
+  background: radial-gradient(ellipse at 55% 0%, #700f13, #320305);
+}
+.flakes {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+.flakes i {
+  position: absolute;
+  background: #fff;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  opacity: 0.83;
+  animation: drift 7s linear infinite;
+}
+@keyframes drift {
+  from {
+    transform: translateY(-38px);
+  }
+  to {
+    transform: translateY(48px);
+  }
+}
+.countdown > a,
+.countdown > div {
+  position: relative;
+  text-shadow: 0 1px 5px #300;
+}
+@media (prefers-reduced-motion: reduce) {
+  .flakes i {
+    animation: none;
+  }
+}
+.modelBar {
+  display: flex;
+  align-items: center;
+  margin: 10px -17px 0;
+  position: relative;
+}
+.modelBar > button {
+  display: grid;
+  place-items: center;
+  padding: 0;
+  flex: 0 0 17px;
+}
+.modelBar svg {
+  width: 16px;
+}
+.modelBar .subcats {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  scroll-snap-type: x proximity;
+}
+.modelBar .subcats button {
+  flex: 0 0 calc((100% - 32px) / 5);
+  padding: 6px 4px;
+  font-size: clamp(11px, 1vw, 15px);
+  scroll-snap-align: start;
+}
+.modelBar .subcats button:hover {
+  border-color: #b72c26;
+}
+.diamondPromo {
+  background:
+    linear-gradient(#5a000122, #71000b00 48%, #70000b 78%),
+    url("/card.webp") center top/100% auto no-repeat,
+    #800012;
+  justify-content: flex-end;
+  padding: 14px 0 28px;
+}
+.productPage .trail {
+  padding-top: 10px;
+  color: #777;
+  line-height: 1.7;
+  font-size: 11px;
+}
+.productPage .trail a:hover {
+  text-decoration: underline;
+}
+.productPage .trail strong {
+  color: #222;
+  font-weight: 400;
+}
+.productPage .gallery {
+  position: relative;
+}
+.productPage .tags {
+  left: auto;
+  right: 5%;
+  z-index: 1;
+}
+.codeBlock {
+  margin-left: auto;
+  text-align: right;
+}
+.codeBlock a {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 4px;
+  font-size: 11px;
+  margin-top: 6px;
+}
+#reviews {
+  scroll-margin-top: 180px;
+}
+.productPage details {
+  padding: 11px;
+  margin: 10px 0;
+}
+.productPage .detail .btn {
+  background: #ca202e;
+  color: white;
+}
+.productPage .detail .btn:hover {
+  background: #a01622;
+}
+@media (min-width: 1101px) {
+  .listing,
+  .productPage {
+    width: min(91%, 1440px);
+    margin: 15px auto;
+  }
+  .productPage {
+    margin-top: 0;
+  }
+  .productPage .detail {
+    display: grid;
+    grid-template-columns: 51% 39%;
+    gap: 5%;
+    margin-top: 16px;
+  }
+  .productPage .gallery img {
+    width: 100%;
+  }
+  .productPage .detail h1 {
+    font-size: 22px;
+    font-weight: 400;
+  }
+  .productPage .detail select {
+    height: 50px;
+    margin: 15px 0 10px;
+  }
+  .productPage .detail .row {
+    margin: 7px 0;
+  }
+}
+@media (max-width: 900px) {
+  .modelBar {
+    margin: 0;
+  }
+  .modelBar .subcats button {
+    flex-basis: auto;
+    padding: 7px 12px;
+  }
+  .diamondPromo {
+    padding: 10px 0 18px;
+  }
+  .productPage .trail {
+    font-size: 10px;
+  }
+}
+
+.search .searchResults a {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 48px 1fr auto;
+  text-align: left;
+  gap: 8px;
+  font-size: 12px;
+  padding: 6px 10px;
+}
+.searchResults img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+.searchResults small {
+  display: block;
+  color: #666;
+}
+.search .searchResults button {
+  position: static;
+  display: block;
+  width: 100%;
+  padding: 12px;
+  background: #f6f6f6;
+  color: #9f1420;
+  font-size: 13px;
+}
+.search:not(:focus-within) .searchResults {
+  display: none;
+}
+.search:focus-within .searchResults {
+  display: block;
+  max-height: 55vh;
+  overflow: auto;
+}
+.emptyBasket > p {
+  border: 1px solid #faebcc;
+  border-radius: 4px;
+  font-weight: 600;
+}
+.emptyBasket h2 {
+  font-size: clamp(22px, 2.4vw, 32px);
+  font-weight: 400;
+}
+.continueShop {
+  display: inline-block;
+  padding: 18px 0;
+  text-decoration: underline;
+}
+.shipNote {
+  text-align: center;
+  color: #555;
+  font-size: 13px;
+}
+@media (min-width: 821px) {
+  .emptyBasket {
+    padding-top: 115px;
+  }
+}
+@media (max-width: 600px) {
+  .search .searchResults a {
+    font-size: 11px;
+  }
+  .productPage .detail .row {
+    flex-wrap: wrap;
+  }
+}

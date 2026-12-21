@@ -16,6 +16,7 @@ const item = computed(() => cat.get(ui.preview));
       <ZenClose v-if="ui.panel !== 'menu'" @click="ui.panel = ''" /><template
         v-if="ui.panel === 'menu'"
       >
+        <ZenClose aria-label="Menüyü kapat" @click="ui.panel = ''" />
         <div class="menuLinks">
           <NuxtLink
             v-for="entry in [

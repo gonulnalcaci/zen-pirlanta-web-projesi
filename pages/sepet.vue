@@ -13,9 +13,17 @@ useSeo("Sepetim");
     >
   </div>
   <div v-else class="wrap split checkout">
-    <section><ZenTitle>Sepetim</ZenTitle><CartList /></section>
+    <section>
+      <ZenTitle>Sepetim ({{ cart.count }})</ZenTitle><CartList /><NuxtLink
+        class="continueShop"
+        to="/arama"
+        >‹ Alışverişe devam et</NuxtLink
+      >
+    </section>
     <div v-if="cart.count">
-      <OrderSummary /><ZenLink to="/odeme/adres">Alışverişi Tamamla</ZenLink>
+      <OrderSummary />
+      <p class="shipNote">Ücretsiz ve sigortalı teslimat</p>
+      <ZenLink to="/odeme/adres">Alışverişi Tamamla</ZenLink>
     </div>
   </div>
 </template>

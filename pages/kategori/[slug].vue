@@ -14,6 +14,10 @@ const list = db.products
         (["tektas", "alyans"].includes(p.category) ||
           (p.category === "baget" && p.name.includes("Yüzük")))),
   )
-  .sort((a, b) => Number(b.featured ?? false) - Number(a.featured ?? false));
+  .sort(
+    (a, b) =>
+      Number(b.featured ?? false) - Number(a.featured ?? false) ||
+      Number(b.category === slug) - Number(a.category === slug),
+  );
 </script>
 <template><ListingView :title="title" :list="list" /></template>

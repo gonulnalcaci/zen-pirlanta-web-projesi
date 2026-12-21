@@ -35,6 +35,9 @@ export function useFilter(list: Product[]) {
   }
   const result = computed(() => {
     const a = match(filter);
+    if (filter.sort === "new") return a.sort((a, b) => b.id - a.id);
+    if (filter.sort === "fast")
+      return a.sort((a, b) => Number(b.fast) - Number(a.fast));
     return filter.sort
       ? a.sort((a, b) => (a.price - b.price) * (filter.sort === "asc" ? 1 : -1))
       : a;

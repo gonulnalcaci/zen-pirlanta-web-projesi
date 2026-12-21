@@ -1,9 +1,27 @@
 <script setup lang="ts">
-import { Truck, ShieldCheck, Info, MessageCircle } from "lucide-vue-next";
+import {
+  Share,
+  Camera,
+  Truck,
+  ShieldCheck,
+  Info,
+  MessageCircle,
+} from "lucide-vue-next";
 const { db, ui, cat, auth, fav, cart, toast } = useShop();
 const item = cat.get(Number(useRoute().params.id));
 if (!item) throw createError({ statusCode: 404, fatal: true });
 useSeo(item.name);
+const category = db.categories.find((c) => c.id === item.category);
+const productUrl = useRequestURL().href;
+const shareOpen = ref(false);
+async function shareProduct() {
+  try {
+    await navigator.clipboard.writeText(location.href);
+    toast("Ürün bağlantısı kopyalandı");
+  } catch {
+    shareOpen.value = true;
+  }
+}
 const recent = useRecent();
 onMounted(() => recent.remember(item.id));
 const zoom = ref(false),
@@ -23,11 +41,37 @@ const zoom = ref(false),
   size = ref(options[0]);
 </script>
 <template>
-  <div class="wrap">
-    <BreadTrail :title="item.name" />
+  <div class="wrap productPage">
+    <div class="trail">
+      <NuxtLink to="/">ANASAYFA</NuxtLink>　/　<NuxtLink
+        :to="'/kategori/' + item.category"
+        >{{ category?.name }}</NuxtLink
+      ><template v-if="item.style"
+        >　/　<NuxtLink
+          :to="{
+            path: '/kategori/' + item.category,
+            query: { model: item.style },
+          }"
+          >{{ item.style }}</NuxtLink
+        ></template
+      >　/　<strong>{{ item.name }}</strong>
+    </div>
     <div class="detail">
       <div class="center">
-        <div class="gallery" @click="zoom = !zoom">
+        <div
+          class="gallery"
+          role="button"
+          tabindex="0"
+          aria-label="Ürün görselini yakınlaştır"
+          :aria-pressed="zoom"
+          @keydown.enter.prevent="zoom = !zoom"
+          @keydown.space.prevent="zoom = !zoom"
+          @click="zoom = !zoom"
+        >
+          <div class="tags">
+            <span class="black" v-if="item.fast">AYNI GÜN<br />KARGO</span
+            ><span v-if="item.id <= 24">ÇOK<br />SATAN</span>
+          </div>
           <ZenPhoto :class="{ zoom }" :image="item.image" :name="item.name" />
         </div>
         <button @click="zoom = false">Tam görünüm</button> ·
@@ -37,9 +81,17 @@ const zoom = ref(false),
         <ZenTitle>{{ item.name }}</ZenTitle>
         <div class="row">
           <ZenBadge v-if="item.sale">Net İndirim<br />%50</ZenBadge
-          ><ProductPrice :p="item" /><ZenNote style="margin-left: auto"
-            >Ürün Kodu: Z{{ item.id }}</ZenNote
-          >
+          ><ProductPrice :p="item" />
+          <div class="codeBlock">
+            <ZenNote>Ürün Kodu: Z{{ item.id }}</ZenNote
+            ><a href="#reviews"
+              ><Camera :size="14" />Yorumlar<ClientOnly
+                >({{
+                  auth.data.reviews.filter((v) => v.id === item.id).length
+                }})</ClientOnly
+              ></a
+            >
+          </div>
         </div>
         <ZenButton @click="cart.add(item.id, size)">HEMEN SATIN AL</ZenButton>
         <div class="row">
@@ -50,9 +102,17 @@ const zoom = ref(false),
             ><ZenHeart
               style="margin-left: auto"
               :active="fav.ids.includes(item.id)"
-              @click="fav.toggle(item.id)"
-          /></ClientOnly>
+              @click="fav.toggle(item.id)" /></ClientOnly
+          ><button aria-label="Ürün bağlantısını kopyala" @click="shareProduct">
+            <Share :size="20" />
+          </button>
         </div>
+        <input
+          v-if="shareOpen"
+          readonly
+          aria-label="Ürün bağlantısı"
+          :value="productUrl"
+        />
         <p class="row">
           <Info /><NuxtLink to="/bilgi/kart"
             ><u>Diamond Card</u> •
@@ -85,6 +145,16 @@ const zoom = ref(false),
         </details>
         <details>
           <summary>Ürün Açıklaması</summary>
+          <p v-if="item.carat !== '0,00' && item.featured">
+            Toplam taş ağırlığı {{ item.carat }} karat.
+          </p>
+          <p>
+            {{
+              item.fast
+                ? "Aynı gün kargoya verilir."
+                : "Hazırlık süresi 2–4 iş günüdür."
+            }}
+          </p>
           {{ item.name }} •
           <NuxtLink :to="'/marka/' + item.brand"
             >{{ item.brand }} Koleksiyonu</NuxtLink
@@ -92,7 +162,9 @@ const zoom = ref(false),
         </details>
       </section>
     </div>
-    <ClientOnly><ReviewForm :id="item.id" /></ClientOnly>
+    <div id="reviews">
+      <ClientOnly><ReviewForm :id="item.id" /></ClientOnly>
+    </div>
     <h2>Benzer Ürünler</h2>
     <ProductGrid
       :list="

@@ -1,10 +1,37 @@
 <script setup lang="ts">
-import { Filter as Funnel, ArrowUpDown, Search } from "lucide-vue-next";
+import {
+  ChevronLeft,
+  ChevronRight,
+  Filter as Funnel,
+  ArrowUpDown,
+  Search,
+} from "lucide-vue-next";
 import type { Product } from "~/types";
 const props = defineProps<{ title: string; list: Product[] }>();
 const ui = useUi(),
   { filter, result, reset, draft, prepare, apply, preview, styles, ranges } =
     useFilter(props.list);
+const strip = ref<HTMLDivElement>();
+const route = useRoute(),
+  category = String(route.params.slug || "");
+const labels = (s: string) =>
+  category === "yuzuk" && !s.includes("Yüzük")
+    ? ["Safir", "Zümrüt", "Yakut", "Renkli Taşlı"].includes(s)
+      ? "Pırlanta " + s + " Yüzükler"
+      : s + " Pırlanta Yüzükler"
+    : s;
+function slide(direction: number) {
+  const el = strip.value;
+  if (el)
+    el.scrollBy({ left: direction * (el.clientWidth + 8), behavior: "smooth" });
+}
+onMounted(() => {
+  const el = strip.value;
+  const picked = el?.querySelector<HTMLElement>(".picked");
+  if (el && picked)
+    el.scrollLeft =
+      picked.offsetLeft - el.clientWidth / 2 + picked.offsetWidth / 2;
+});
 function launch() {
   prepare();
   ui.panel = "filter";
@@ -33,17 +60,37 @@ function topPage() {
       <select v-model="filter.sort" aria-label="Sıralama">
         <option value="">Sırala</option>
         <option value="asc">Artan Fiyat</option>
-        <option value="desc">Azalan Fiyat</option></select
+        <option value="desc">Azalan Fiyat</option>
+        <option value="new">En Yeniler</option>
+        <option value="fast">Hızlı Kargo</option></select
       ><ArrowUpDown />
     </div>
-    <div class="subcats">
-      <button
-        v-for="s in styles"
-        :key="s"
-        :class="{ picked: filter.styles.includes(s) }"
-        @click="single(s)"
-      >
-        {{ s }} {{ title }}
+    <div v-if="styles.length" class="modelBar">
+      <button aria-label="Önceki modeller" @click="slide(-1)">
+        <ChevronLeft />
+      </button>
+      <div ref="strip" class="subcats">
+        <button
+          :class="{ picked: !filter.styles.length }"
+          @click="
+            prepare();
+            draft.styles = [];
+            commit();
+          "
+        >
+          {{ route.name === "kategori-slug" ? "Tüm " + title : "Tümü" }}
+        </button>
+        <button
+          v-for="s in styles"
+          :key="s"
+          :class="{ picked: filter.styles.includes(s) }"
+          @click="single(s)"
+        >
+          {{ labels(s) }}
+        </button>
+      </div>
+      <button aria-label="Sonraki modeller" @click="slide(1)">
+        <ChevronRight />
       </button>
     </div>
     <div
@@ -114,20 +161,21 @@ function topPage() {
             <div class="choices">
               <label v-for="s in styles" :key="s"
                 ><input type="checkbox" v-model="draft.styles" :value="s" />{{
-                  s
-                }}
-                {{ title }}</label
-              >
-            </div>
-            <p>Karat</p>
-            <div class="choices">
-              <label v-for="(r, n) in ranges" :key="r"
-                ><input type="checkbox" v-model="draft.carats" :value="n" />{{
-                  r
+                  labels(s)
                 }}</label
               >
             </div>
-            <label
+            <template
+              v-if="list.some((p) => parseFloat(p.carat.replace(',', '.')) > 0)"
+              ><p>Karat</p>
+              <div class="choices">
+                <label v-for="(r, n) in ranges" :key="r"
+                  ><input type="checkbox" v-model="draft.carats" :value="n" />{{
+                    r
+                  }}</label
+                >
+              </div> </template
+            ><label
               >Koleksiyon<select v-model="draft.brand">
                 <option value="">Tümü</option>
                 <option v-for="b in new Set(list.map((p) => p.brand))" :key="b">

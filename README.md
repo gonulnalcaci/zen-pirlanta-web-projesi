@@ -8,13 +8,13 @@ Node.js 26.15.0 ve npm ile test edildi. TypeScript API doğrudan Node ile çalı
 
 1. Proje dizininde `npm install` çalıştırın.
 2. Bir terminalde `npm run api` ile 127.0.0.1:3001 adresini başlatın.
-3. İkinci terminalde `npm run dev` çalıştırıp terminalin verdiği localhost adresini açın. Bu oturumda hazır çalışan sürüm http://127.0.0.1:3031 adresindedir. API zaten çalışıyorsa ikinci bir kopya başlatmayın.
+3. İkinci terminalde `npm run dev` çalıştırıp terminalin verdiği localhost adresini açın. Varsayılan API adresi http://127.0.0.1:3001 olup birden fazla sürüm aynı anda çalıştırılacaksa her sürüm için farklı port seçin.
 
 Yerel oturumda giriş penceresinde **Demo bilgilerini doldur** seçeneği bulunur. Hesap demo@example.test, şifre Demo1234 ve örnek sipariş Z1001. Yerel depolama yalnızca test içindir. Gerçek parola, kart veya kişisel bilgi girmeyin. Adres denemesi için 05000000000 ve Örnek Sokak 12 kullanılabilir. Ödeme test kodu 1234. Sipariş kaydı oturumdaki kullanıcıya aittir.
 
 ## Firebase Emulator Suite ile yerel doğrulama
 
-http://127.0.0.1:3033/ adresindeki sürüm bu oturumda gerçek Firebase SDK’sı ve yerel emülatörler ile çalışır. Yukarıdaki demo hesabı ve sipariş geçerlidir. Emülatörler yeniden başlatılınca demo verilerini yeniden oluşturun. Varsayılan yerel mod bu adımları gerektirmez.
+Firebase SDK testi için aşağıdaki emülatör ayarlarını kullanın. Yukarıdaki demo hesabı ve sipariş geçerlidir. Emülatörler yeniden başlatılınca demo verilerini yeniden oluşturun. Varsayılan yerel mod bu adımları gerektirmez.
 
 1. Java 17 ile test edildi. Proje kökünde `npx firebase-tools@13.35.1 emulators:start --project demo-zen-local --only auth,firestore` komutunu çalıştırın.
 2. Ayrı terminalde `npm run firebase` çalıştırın. Bu işlem yalnızca demo-zen-local üzerinde deneme hesaplarını hazırlar, örnek kayıtları sıfırlar ve erişim kurallarını kontrol eder. Yetkisiz yazma testinde PERMISSION_DENIED beklenir. Testin sonunda OK görünür.
@@ -77,3 +77,9 @@ Ana sayfadaki hizmet açıklamaları fareyle veya klavye odağıyla açılır. D
 ## Görsel kategori menüleri
 
 12 kategoride 71 model bağlantısı bulunur. Model bağlantıları kategori listesini filtreler. Papatya yüzük ayrıca Lotus kampanyasından açılır. Katalog güncellendiğinde Express sunucusunu yeniden başlatın. Express bağlantısı olmayan yerel gösterim için PowerShell'de `$env:NUXT_PUBLIC_API='/api'` ayarlayıp `npm run dev` çalıştırabilirsiniz. Bu seçenek aynı örnek JSON verisini Nuxt üzerinden okur. Varsayılan kullanım Express'tir.
+
+## Güncel yerel önizleme
+
+Bu çalışma oturumundaki son sürüm http://127.0.0.1:3041/ adresinde, API 3042 portunda çalışır. Başka bir bilgisayarda üstteki standart kurulum yeterlidir. Aynı portlarla çalışmak için ilk PowerShell oturumunda `$env:ZEN_API_PORT="3042"` ve ardından `npm run api`, ikinci oturumda `$env:NUXT_PUBLIC_API="http://127.0.0.1:3042"` ve ardından `npm run dev -- --port 3041` komutlarını kullanın.
+
+Aramada Z197 koduyla safir yüzüğü bulun. Ürün bağlantısını kopyalayın, ölçüyü seçin ve ürünü sepete ekleyin. Kategori sayfasında oklarla diğer modellere geçin. Tüm modeller düğmesi yalnızca model seçimini kaldırır. Tüm filtreleri sıfırlamak için Filtreleri temizle seçeneğini kullanın.

@@ -15,7 +15,7 @@ const deals = [
   ["Aynı Gün Kargo", "kampanya/hizli"],
   ["Çok Satanlar", "kampanya/populer"],
   ["Hediye Önerileri", "kampanya/hediye"],
-  ["Oval Tektaş Pırlanta Yüzük", "kategori/tektas"],
+  ["Oval Tektaş Pırlanta Yüzük", "kategori/tektas?model=Oval"],
   ["Özel Koleksiyonlar", "koleksiyonlar"],
   ["ZEN HIGH JEWELRY", "marka/Zenith"],
   ["YENİ GELENLER", "kampanya/yeni"],

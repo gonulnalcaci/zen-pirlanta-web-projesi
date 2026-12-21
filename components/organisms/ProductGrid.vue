@@ -7,7 +7,10 @@ onMounted(() => (mounted.value = true));
 </script>
 <template>
   <div v-if="list.length" class="grid">
-    <NuxtLink class="promo" v-if="promo && list.length > 2" to="/bilgi/kart"
+    <NuxtLink
+      class="promo diamondPromo"
+      v-if="promo && list.length > 2"
+      to="/bilgi/kart"
       ><i>Diamond Card</i> ile <strong>%5</strong> PUAN KAZANIN</NuxtLink
     >
     <ProductTile

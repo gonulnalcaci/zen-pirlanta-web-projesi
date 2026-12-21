@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 const base = process.env.SITE || "http://localhost:3000";
-const db = await (await fetch("http://127.0.0.1:3001/catalog")).json();
+const db = await (await fetch(`http://127.0.0.1:${process.env.ZEN_API_PORT||3001}/catalog`)).json();
 const urls = new Set([
   "/",
   ...db.products.map((p) => "/urun/" + p.id),

@@ -61,4 +61,4 @@ app.get("/campaigns", (_, r) => r.json(db.products.filter((p) => p.sale)));
 app.get("/fast", (_, r) => r.json(db.products.filter((p) => p.fast)));
 app.get("/popular", (_, r) => r.json(db.products.slice(0, 8)));
 app.use((_, r) => r.status(404).json({ error: "Kayıt bulunamadı" }));
-app.listen(3001, "127.0.0.1");
+app.listen(Number(process.env.ZEN_API_PORT || 3001), "127.0.0.1");

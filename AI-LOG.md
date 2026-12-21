@@ -54,3 +54,7 @@ Kullanıcının ekran görüntüsüne göre altı hizmete kırmızı üst kenarl
 ## Görsel kategori menüleri
 
 Kullanıcı, yüzük menüsü örneğine göre ürün çeşitliliği istedi. Codex ve ImageGen ile 72 yeni ürün ve 12 kategoriye özel model bağlantıları hazırlandı. Ürün seçenekleri görsel numarasından bağımsız hale getirildi. İlk çıktıda Türkçe karakterler bozuldu. UTF-8 katalog yeniden üretildi. Yerel ağ bağlantısı kısıtlandığından Express testleri bellek içi isteklerle ve statik üretim yerel JSON ile çalıştırıldı.
+
+## Son arayüz karşılaştırması
+
+Canlı sayfanın sayaç, liste, safir yüzük ve boş sepet bölümleri incelendi. Eski API 188 ürün döndürdüğü için yeni katalog ayrı bir portta açıldı. Model şeridi, ürün kodu araması, ürün yolu, yorum bağlantısı, paylaşma, sıralama ve sepet iyileştirildi. TypeScript, üretim derlemesi ve sekiz otomatik test geçti. Üretim çıktısı üzerinde 416 adres ve 260 ürün kodu kontrol edildi. Geçersiz ürün 404 döndürdü. Yeni portta görsel tarayıcı doğrulaması yapılamadı.
