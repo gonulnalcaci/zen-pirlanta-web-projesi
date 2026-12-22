@@ -58,3 +58,7 @@ Kullanıcı, yüzük menüsü örneğine göre ürün çeşitliliği istedi. Cod
 ## Son arayüz karşılaştırması
 
 Canlı sayfanın sayaç, liste, safir yüzük ve boş sepet bölümleri incelendi. Eski API 188 ürün döndürdüğü için yeni katalog ayrı bir portta açıldı. Model şeridi, ürün kodu araması, ürün yolu, yorum bağlantısı, paylaşma, sıralama ve sepet iyileştirildi. TypeScript, üretim derlemesi ve sekiz otomatik test geçti. Üretim çıktısı üzerinde 416 adres ve 260 ürün kodu kontrol edildi. Geçersiz ürün 404 döndürdü. Yeni portta görsel tarayıcı doğrulaması yapılamadı.
+
+## Demo videosu
+
+PDF’deki karşılaştırma ve sipariş akışı şartları için 34 sahnelik bir video düzenlendi. Sharp ile mevcut ekran kareleri ve güncel katalog görselleri başlıklarla yerleştirildi. Önceki sürüm görüntüleri etiketlendi. FFmpeg ile 1920 × 1080 H.264 çıktının 2380 karesi baştan sona çözümlendi.

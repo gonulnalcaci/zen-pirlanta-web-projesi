@@ -26,7 +26,7 @@ Codex dosya yapısını, örnek veriyi, Vue bileşenlerini, kullanıcı veri kat
 
 ## Ana sayfanın son sürümü
 
-Sekiz kampanya bandı, dört kesim sayfası, ürün pencereli sosyal galeri, üç rehber kartı ve açılır bilgi bölümü eklendi. Üçüncü slaytta özgün görsel, kar animasyonu ve isteğe bağlı müzik var. Garanti kaydı örneği Z168 koduyla tarayıcıda denenebilir. Sosyal simgeler yerel seçkiye açılır. Set ve charm sayfaları örnek katalogdaki tamamlayıcı ürünleri ve bileklikleri listeler. Demo.mp4 bu düzenlemelerden önceki sürümü gösterir.
+Sekiz kampanya bandı, dört kesim sayfası, ürün pencereli sosyal galeri, üç rehber kartı ve açılır bilgi bölümü eklendi. Üçüncü slaytta özgün görsel, kar animasyonu ve isteğe bağlı müzik var. Garanti kaydı örneği Z168 koduyla tarayıcıda denenebilir. Sosyal simgeler yerel seçkiye açılır. Set ve charm sayfaları örnek katalogdaki tamamlayıcı ürünleri ve bileklikleri listeler. Demo.mp4 (3 dakika 58 saniye) güncel katalogdan örnekler ve önceki sürüme ait etiketli alışveriş ekranlarını içerir. Anlatım yazılıdır.
 
 
 Son kontrolde güncel Express kataloğuyla sekiz test geçti. Üretim çıktısında 416 adres ve 260 ürün kodu denetlendi. Yeni sürümün tarayıcıda görsel karşılaştırması tamamlanamadı.
