@@ -2,6 +2,8 @@
 
 [Zen Pırlanta](https://www.zenpirlanta.com/) geniş ürün ağacı, koleksiyonları ve çok adımlı alışveriş akışı nedeniyle seçildi. Yalnızca yerel eğitim demosudur. Gerçek satış, stok, kargo ve ödeme yoktur. Uygulama özgün görseller kullanır. Demo videosunda karşılaştırma amacıyla referans ekranları da yer alır.
 
+[Sesli proje sunumu](./Demo.mp4) · 7 dakika 30 saniye. Video, hedef site ile projeyi karşılaştırır. Aramadan siparişe kadar alışveriş adımlarını ilgili bileşenler ve Pinia depolarıyla birlikte gösterir. Sunumda ekran görüntüleri ve okunabilirlik için yeniden çizilen arayüzler kullanılmıştır.
+
 ## Kurulum
 
 Node.js 26.15.0 ve npm ile test edildi. TypeScript API doğrudan Node ile çalıştığından güncel Node 24 veya 26 kullanın. Windows PowerShell'de npm yerine npm.cmd yazılabilir.
@@ -63,12 +65,12 @@ API açıkken `npm test`, `npm run check`, `npm run generate` ve `npm run build`
 
 ## Sınırlar
 
-Referansın güncel tüm ürünleri, videoları, her kampanya içeriği, özel hesap ekranları ve üçüncü taraf servisleri birebir çoğaltılmadı. 108 model görseli farklı ürünlerde yeniden kullanılır. Galeri tam görünüm ve yakın plan sunar. Yardım paneli yerel bağlantılardan oluşur. Bülten, ödeme, stok ve kargo simülasyondur. Firebase Authentication ve Firestore yerel emülatörlerle test edildi. Bulut projesi ve gerçek e-posta gönderimi doğrulanmadı. Demo.mp4 anlatım başlıklarıyla tarayıcı karelerinden oluşturuldu. Video girişten sonraki dört sahnede hedef siteyi ve uygulamayı karşılaştırır. Yerel Git geçmişinin ilk bölümünde test edilen çalışma sonradan işlevsel parçalara ayrıldı. Dışarıya yükleme veya herkese açık yayın yapılmadı.
+Referansın güncel tüm ürünleri, videoları, her kampanya içeriği, özel hesap ekranları ve üçüncü taraf servisleri birebir çoğaltılmadı. 108 model görseli farklı ürünlerde yeniden kullanılır. Galeri tam görünüm ve yakın plan sunar. Yardım paneli yerel bağlantılardan oluşur. Bülten, ödeme, stok ve kargo simülasyondur. Firebase Authentication ve Firestore yerel emülatörlerle test edildi. Bulut projesi ve gerçek e-posta gönderimi doğrulanmadı. Yerel Git geçmişinin ilk bölümünde test edilen çalışma sonradan işlevsel parçalara ayrıldı.
 
 
 ## Ana sayfanın son sürümü
 
-Sekiz kampanya bandı, dört kesim sayfası, ürün pencereli sosyal galeri, üç rehber kartı ve açılır bilgi bölümü eklendi. Üçüncü slaytta özgün görsel, kar animasyonu ve isteğe bağlı müzik var. Garanti kaydı örneği Z168 koduyla tarayıcıda denenebilir. Sosyal simgeler yerel seçkiye açılır. Set ve charm sayfaları örnek katalogdaki tamamlayıcı ürünleri ve bileklikleri listeler. Demo.mp4 (3 dakika 58 saniye) güncel katalogdan örnekler ve önceki sürüme ait etiketli alışveriş ekranlarını içerir. Anlatım yazılıdır.
+Sekiz kampanya bandı, dört kesim sayfası, ürün pencereli sosyal galeri, üç rehber kartı ve açılır bilgi bölümü eklendi. Üçüncü slaytta özgün görsel, kar animasyonu ve isteğe bağlı müzik var. Garanti kaydı örneği Z168 koduyla tarayıcıda denenebilir. Sosyal simgeler yerel seçkiye açılır. Set ve charm sayfaları örnek katalogdaki tamamlayıcı ürünleri ve bileklikleri listeler.
 
 
 Ana sayfadaki hizmet açıklamaları fareyle veya klavye odağıyla açılır. Dokunmatik ekranda ilk dokunuş açıklamayı, ikincisi bilgi sayfasını açar.
